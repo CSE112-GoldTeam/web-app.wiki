@@ -2,7 +2,7 @@
 These use cases detail the process a patient will go through.
 
 ## Checkin Start
-**URL:** /offices/:id/checkin
+**URL:** /office/:id/checkin
 
 **Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/58398056>
 
@@ -18,7 +18,7 @@ These use cases detail the process a patient will go through.
 
 
 ## Enter Code
-**URL:** /offices/:id/entercode
+**URL:** /office/:id/entercode
 
 **Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59544558>
 
@@ -38,7 +38,7 @@ These use cases detail the process a patient will go through.
 
 
 ## No Code
-**URL:** /offices/:id/nocode
+**URL:** /office/:id/nocode
 
 **Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59786086>
 
@@ -58,7 +58,7 @@ These use cases detail the process a patient will go through.
 
 
 ## Appointment Info
-**URL:** /offices/:id/apptinfo
+**URL:** /office/:id/apptinfo
 
 **Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59786084>
 

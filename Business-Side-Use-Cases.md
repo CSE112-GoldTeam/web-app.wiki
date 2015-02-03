@@ -1,0 +1,71 @@
+# Business-Side Use Cases
+These use cases deal with actions only done by a business.
+ 
+## Business Navbar
+**URL:** N/A
+
+**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/58448974>
+
+**Purpose:** The navbar that will be included at the top of business pages
+
+**Workflow:**
+* If user clicks "Login" button redirect to 
+* If user clicks "About Us" button redirect to 
+* If user clicks "Features" button redirect to
+* If user clicks "RoboBetty Logo" redirect to
+
+**Other:**
+
+## Landing Page
+**URL:** /
+
+**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/58448974>
+
+**Purpose:** Give a quick introduction as to what RoboBetty is and convince people to sign up.
+
+**Workflow:**
+* (optional) User enters their company name into textbox
+    * If user clicks "Start" button redirect to [Company Registration](#company-registration)
+
+**Other:**
+* Include [Business Navbar](#business-navbar)
+
+## Company Registration
+**URL:** /register
+
+**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/584405524>
+
+**Purpose:** Allow a company to sign up for RoboBetty.
+
+**Workflow:**
+* If server detects POST data then:
+    * If the data verifies then redirect to 
+    * Otherwise, display errors and populate the form fields with the user data to let them fix the errors
+* If user entered their company name on the [Landing Page](#landing-page) then fill the company name field with that value
+* User fills out rest of the fields:
+    * Company Name
+    * Full Name
+    * Email
+    * Phone Number
+    * Password
+* User clicks "Sign Up" button and is redirected to [Company Registration](#company-registration)
+
+**Other:**
+* Include [Business Navbar](#business-navbar)
+* If we have extra time let's add in client-side validation as well
+
+
+## Office Configuration
+**URL:** /config
+
+**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59524482>
+
+**Purpose:** Allow a company to change their RoboBetty settings
+
+**Workflow:**
+* If server detects POST data then:
+    * Update the settings in the database
+* User modifies settings
+* User clicks "Save" button and is redirected to [Office Configuration](#office-configuration)
+
+**Other:** N/A

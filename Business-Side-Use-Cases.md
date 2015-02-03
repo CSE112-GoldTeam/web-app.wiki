@@ -9,10 +9,10 @@ These use cases deal with actions only done by a business.
 **Purpose:** The navbar that will be included at the top of business pages
 
 **Workflow:**
-* If user clicks "Login" button redirect to 
+* If user clicks "Login" button redirect to [Company Login](#company-login)
 * If user clicks "About Us" button redirect to 
 * If user clicks "Features" button redirect to
-* If user clicks "RoboBetty Logo" redirect to
+* If user clicks "RoboBetty Logo" redirect to [Landing Page](#landing-page)
 
 **Other:**
 
@@ -24,11 +24,30 @@ These use cases deal with actions only done by a business.
 **Purpose:** Give a quick introduction as to what RoboBetty is and convince people to sign up.
 
 **Workflow:**
-* (optional) User enters their company name into textbox
-    * If user clicks "Start" button redirect to [Company Registration](#company-registration)
+* If user clicks "Start" button redirect to [Company Registration](#company-registration)
+    * (optional) If user entered their company name into textbox pass it along as POST data
 
 **Other:**
 * Include [Business Navbar](#business-navbar)
+
+
+## Company Login
+**URL:** /login
+
+**Wireframe:** Not Completed
+
+**Purpose:** Allow a company to log in to RoboBetty
+
+**Workflow:**
+* If server detects POST data then:
+    * If the supplied email and password are correct then redirect to [Office Configuration](#office-configuration)
+    * Otherwise, display errors.
+* User fills out email address and password
+* User clicks "Login" button and is redirected to [Company Login](#company-login)
+
+**Other:**
+* Include [Business Navbar](#business-navbar)
+
 
 ## Company Registration
 **URL:** /register

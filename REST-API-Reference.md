@@ -1,9 +1,10 @@
 # REST API Reference
-This reference organizes resources by Method type, URI, and a description.
+This reference organizes resources by Method type, URI, and a description. The URI is relative to the URI https://robobetty.heroku.com/
 
-### [Example] Users
-Method| URI | Description
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+## Resource: Users (Example)
+### Get a user
+**GET** `/api/user/:id`
+***
+
+
+***

@@ -2,6 +2,10 @@
 The api resources are organized as followed: the resource, its methods type with a uri, an example request and response if any, and a description of its parameters.
 ## Table of Contents
 * [Users](#users-example-resource)
+   * [Get a user](#get-a-user)
+   * [Create a new user](#create-a-new-user)
+   * [Delete a user](#delete-a-user)
+
 
 ## Users (Example Resource)
 ### Get a user

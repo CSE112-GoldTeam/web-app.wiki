@@ -44,7 +44,7 @@ N/A
 
 ***
 
-### Delete a new user
+### Delete a user
 **DELETE** `/api/user/:id`
 
 **Request:**

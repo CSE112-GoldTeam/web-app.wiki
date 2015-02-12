@@ -1,5 +1,8 @@
 # REST API Reference
 The api resources are organized as followed: the resource, its methods type with a uri, an example request and response if any, and a description of its parameters.
+## Table of Contents
+1. [Users](#Users)
+
 ## Users (Example Resource)
 ### Get a user
 **GET** `/api/user/:id`

@@ -51,7 +51,7 @@ N/A
 ```
 NA
 ```
-**RESPONSE:**
+**Response:**
 ```
 NA
 ```

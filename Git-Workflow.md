@@ -32,3 +32,19 @@ Each commit should reflect a small, isolated change. Avoid having one commit cov
 2. Styled registration page.
 3. Created API for registering new user.
 4. Added Angular controller to handle user registration.
+
+# Working with a partner on branches
+Let's say there are two people X and Y working together on a feature branch. Here's what their process would look like to start the new branch:
+
+1. X and Y both make sure they're up to date with Github using `git checkout develop` and then `git pull`
+2. X then creates a new feature branch using `git checkout -b branch-name`
+3. X pushes the branch to Github using `git push -u origin branch-name`
+4. Y gets the new branch info using `git fetch` and then checkouts out the branch with `git co -b branch-name origin/branch-name`
+
+Now that they have a shared branch here's how they work on it together:
+
+1. X makes some changes to files.
+2. X adds those files using `git add file-name`
+3. X commits those files with `git commit -m 'commit messages goes here'`
+4. X pushes their changes to Github with `git push origin branch-name`
+5. Y gets X's updates with `git pull` and resolves any merge issues (see [here](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) for help on how to do that)

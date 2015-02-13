@@ -39,7 +39,7 @@ Let's say there are two people X and Y working together on a feature branch. Her
 1. X and Y both make sure they're up to date with Github using `git checkout develop` and then `git pull`
 2. X then creates a new feature branch using `git checkout -b branch-name`
 3. X pushes the branch to Github using `git push -u origin branch-name`
-4. Y gets the new branch info using `git fetch` and then checkouts out the branch with `git co -b branch-name origin/branch-name`
+4. Y gets the new branch info using `git fetch` and then checkouts out the branch with `git checkout -b branch-name origin/branch-name`
 
 Now that they have a shared branch here's how they work on it together:
 

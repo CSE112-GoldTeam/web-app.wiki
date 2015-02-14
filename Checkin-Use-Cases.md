@@ -8,7 +8,16 @@ These use cases detail the process a patient will go through.
 
 **Purpose:** The initial page a patient will see when walking in that will call attention to them so they know the tablet/computer is what they should be interacting with.
 
-**Workflow:**
+**Brief:** The patient clicks/taps the button that allows them to start the check-in process of filling necessary information or the assistance button if there are any confusion or technical difficulties. 
+
+**General Workflow:**
+* The application system provides a page/interface for the user with the two main features of buttons specifying the option of checking in or asking for assistance. 
+* If the check-in option is selected with a click/tap, the patient enters into a new page where he is asked entered basic information to identify themselves. 
+* If the assistance option is selected with a click/tap, the system informs the user to be wait with patience for assistance. 
+* After filling in information for the check-in process, the user saves and submit the check-in information. 
+* The system saves the information and finish any necessary post processing. 
+
+**Technical Workflow:**
 * Retrieve company info using supplied `:id`
 * If no company with that `:id` exists redirect to TODO
 * If user clicks "Check In" button redirect to TODO

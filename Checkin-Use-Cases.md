@@ -16,27 +16,6 @@ These use cases detail the process a patient will go through.
 
 **Other:** N/A
 
-
-## Enter Code
-**URL:** /office/:id/entercode
-
-**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59544558>
-
-**Purpose:** Let user enter their confirmation code (that they got in their appointment email).
-
-**Workflow:**
-* Retrieve company info using supplied `:id`
-* If no company with that `:id` exists redirect to TODO
-* If there is POST data:
-    * If an appointment with supplied confirmation code exists redirect to [Appointment Info](#appointment-info) and pass along `_id`
-    * Otherwise, show error
-* If user clicks "Next" button redirect to [Enter Code](#enter-code)
-    * Pass along data in textbox as POST data
-* If user clicks "No problem" link redirect to TODO
-
-**Other:** N/A
-
-
 ## No Code
 **URL:** /office/:id/nocode
 

@@ -84,8 +84,8 @@ Postconditions: An email with instructions and temporary password for account ac
 **Triggers**: Employees submits the sign up application form. 
 
 **General Workflow:**
-*The employee submits the sign up application form. 
-*The employee receives an email with detailed instructions about the account activation process and a randomly generated temporary password for the user to log in and thus activate the account.
+* The employee submits the sign up application form. 
+* The employee receives an email with detailed instructions about the account activation process and a randomly generated temporary password for the user to log in and thus activate the account.
 
 
 ## Office Configuration

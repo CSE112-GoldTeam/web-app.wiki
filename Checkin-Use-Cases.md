@@ -25,26 +25,6 @@ These use cases detail the process a patient will go through.
 
 **Other:** N/A
 
-## No Code
-**URL:** /office/:id/nocode
-
-**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59786086>
-
-**Purpose:** Let user checkin if they forget their appointment code
-
-**Workflow:**
-* Retrieve company info using supplied `:id`
-* If no company with that `:id` exists redirect to TODO
-* If there is POST data:
-    * If an appointment with supplied first name, last name, and DOB exists redirect to [Appointment Info](#appointment-info) and pass along `_id`
-    * Otherwise, show error
-* If user clicks "Next" button redirect to [No Code](#no-code)
-    * Pass along data in form as POST data
-
-**Other:** 
-* TODO: We need a way for the user to return to [Enter Code](#enter-code)
-
-
 ## Appointment Info
 **URL:** /office/:id/apptinfo
 

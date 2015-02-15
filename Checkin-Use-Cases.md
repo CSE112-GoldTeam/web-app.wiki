@@ -24,22 +24,3 @@ These use cases detail the process a patient will go through.
 * If user clicks "I don't have an appointment" redirect to TODO
 
 **Other:** N/A
-
-## Appointment Info
-**URL:** /office/:id/apptinfo
-
-**Wireframe:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59786084>
-
-**Purpose:** Verify that the user found is really the patient.
-
-**Workflow:**
-* Retrieve company info using supplied `:id`
-* If no company with that `:id` exists redirect to TODO
-* If there is POST data:
-    * If an appointment exists with given POST `_id` then display that data
-    * Otherwise, show TODO
-* If there is no POST data redirect to TODO
-* If user clicks "Not you?" button redirect to TODO
-* If user clicks "Next" button redirect to TODO
-
-**Other:** N/A

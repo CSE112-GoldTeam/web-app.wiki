@@ -73,6 +73,20 @@ These use cases deal with actions only done by a business.
 * Include [Business Navbar](#business-navbar)
 * If we have extra time let's add in client-side validation as well
 
+## Employee Registration
+**Use Case**: Employees are sent an email to activate their account along with a temporary password 
+
+**Brief**: Employees received an email with email address they specified to use in the sign up process. 
+Postconditions: An email with instructions and temporary password for account activation are provided and sent to employees. 
+
+**Preconditions**: Employees has finished the sign up procedure. 
+
+**Triggers**: Employees submits the sign up application form. 
+
+**General Workflow:**
+*The employee submits the sign up application form. 
+*The employee receives an email with detailed instructions about the account activation process and a randomly generated temporary password for the user to log in and thus activate the account.
+
 
 ## Office Configuration
 **URL:** /config
@@ -89,12 +103,17 @@ These use cases deal with actions only done by a business.
 
 **Other:** N/A
 
+
 ## Notification to Employee after Client Check-in
 
 **Purpose:** Employee Dashboard gets Updated and Notification is Sent per Employee’s Account Preferences 
+
 **Brief**: Employee is sent an email notifying them the user who has checked in. 
+
 **Postconditions**: Employee receives an email. 
+
 **Preconditions**: Employee has specified the email address that he would prefer to be notified through. 
+
 **Triggers**: The user finishes the check in process. 
 
 **General Workflow**

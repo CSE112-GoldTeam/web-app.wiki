@@ -35,5 +35,5 @@ These use cases detail the process a patient will go through.
 **General Workflow:**
 
 * The patient presses the "Help Me" button.
-* The pre-defined helper/employee is notified.
+* The pre-defined helper/employee is notified via email (or other pre-defined way).
 * The helper/employee comes to help the patient

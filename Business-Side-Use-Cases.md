@@ -117,6 +117,6 @@ Postconditions: An email with instructions and temporary password for account ac
 **Triggers**: The user finishes the check in process. 
 
 **General Workflow**
-*The user finishes checking-in. 
-*Employee (business owner) received an email notifying them the check-in of a user. 
+* The user finishes checking-in. 
+* Employee (business owner) received an email notifying them the check-in of a user. 
 

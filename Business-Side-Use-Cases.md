@@ -88,3 +88,16 @@ These use cases deal with actions only done by a business.
 * User clicks "Save" button and is redirected to [Office Configuration](#office-configuration)
 
 **Other:** N/A
+
+## Notification to Employee after Client Check-in
+
+**Purpose:** Employee Dashboard gets Updated and Notification is Sent per Employee’s Account Preferences 
+**Brief**: Employee is sent an email notifying them the user who has checked in. 
+**Postconditions**: Employee receives an email. 
+**Preconditions**: Employee has specified the email address that he would prefer to be notified through. 
+**Triggers**: The user finishes the check in process. 
+
+**General Workflow**
+*The user finishes checking-in. 
+*Employee (business owner) received an email notifying them the check-in of a user. 
+

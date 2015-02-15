@@ -24,3 +24,16 @@ These use cases detail the process a patient will go through.
 * If user clicks "I don't have an appointment" redirect to TODO
 
 **Other:** N/A
+
+
+## "Help Me" Button or Assistance Button
+
+**Purpose:** Many users might need help checking in (some users are not as tech-savvy as other). So a "Help Me" kind of button will be present at all stages of the patient check-in.
+
+**Trigger:** The user presses/clicks on the "Help Me" button.
+
+**General Workflow:**
+
+* The patient presses the "Help Me" button.
+* The pre-defined helper/employee is notified.
+* The helper/employee comes to help the patient

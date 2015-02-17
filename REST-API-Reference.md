@@ -52,8 +52,7 @@ N/A
 
 ##Forms
 ###Request a form
-**GET** `/api/business/forms?filter="BusID::{BID}&&FormID
-::{FID}"`
+**GET** `/api/business/:bid/form/:fid`
 
 **Request:**
 ```

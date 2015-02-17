@@ -52,13 +52,12 @@ N/A
 
 ##Forms
 ###Request a form
-**GET** `/api/business/:bid/form/:fid`
+**GET** `/api/business/:bid/form/`
 
 **Request:**
 ```
 {
-BusID: ObjectID("1234"),
-FormID: ObjectID("5678")
+BusID: ObjectID("1234")
 }
 ```
 
@@ -73,4 +72,4 @@ fields: [fieldObject]
 
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
-| `fields` | An array of fieldObjects represented the form associated with the passed in formID | ObjectID |
+| `fields` | An array of fieldObjects represented the form associated with the busniness' form | ObjectID |

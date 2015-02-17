@@ -56,7 +56,6 @@ N/A
 
 **Request:**
 ```
-filter:
 {
 BusID: ObjectID("1234"),
 FormID: ObjectID("5678")

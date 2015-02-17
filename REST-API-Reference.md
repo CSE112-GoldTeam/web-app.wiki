@@ -48,3 +48,27 @@ N/A
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
 | `var`    | description here                       | type     |
+
+
+##Forms
+###Request a form
+**GET** `/api/business/forms?filter="BusID::{BID}&&FormID
+::{FID}"`
+
+**Request:**
+filter:
+{
+BusID: ObjectID("1234"),
+FormID: ObjectID("5678")
+}
+
+**Response**
+{
+fields: [fieldObject]
+}
+
+**Parameters:**
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `fields` | An array of fieldObjects represented the form associated with the passed in formID | ObjectID |

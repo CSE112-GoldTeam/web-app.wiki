@@ -4,7 +4,7 @@ The api resources are organized as followed: the resource, its methods type with
 * [Users](#users-example-resource)
    * [Get a user](#get-a-user)
 * [Business](#business)
-   * [Configure a business](#Configure a business)
+   * [Configure a business](#configure-a-business)
 
 ## Users (Example Resource)
 ### Get a user

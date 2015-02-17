@@ -3,9 +3,8 @@ The api resources are organized as followed: the resource, its methods type with
 ## Table of Contents
 * [Users](#users-example-resource)
    * [Get a user](#get-a-user)
-   * [Create a new user](#create-a-new-user)
-   * [Delete a user](#delete-a-user)
-
+* [Business](#business)
+   * [Configure a business](#Configure a business)
 
 ## Users (Example Resource)
 ### Get a user
@@ -32,3 +31,22 @@ N/A
 | `name`   | First and Last name                    | String   |
 | `age`    | Age of the user                        | integer  |
 | `gender` | Gender of the user                     | String   |
+
+## Business
+### Configure a business
+**GET** `/api/business/:id`
+
+**Request:**
+```
+N/A
+```
+**Response:**
+```
+{  
+}
+```
+**Parameters:**
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `var`    | description here                       | type     |

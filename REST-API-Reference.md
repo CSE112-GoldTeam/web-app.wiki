@@ -52,12 +52,12 @@ N/A
 
 ##Forms
 ###Request a form
-**GET** `/api/business/:bid/form/`
+**GET** `/api/office/:bid/form/`
 
 **Request:**
 ```
 {
-BusID: ObjectID("1234")
+officeID: ObjectID("1234")
 }
 ```
 
@@ -75,7 +75,7 @@ fields: [fieldObject]
 | `fields` | An array of fieldObjects represented the form associated with the busniness' form | ObjectID |
 
 ###Send form response
-**PUT** `/api/business/:id/formResponses/form`
+**PUT** `/api/office/:id/formResponses/form`
 
 **Request:**
 ```
@@ -85,6 +85,22 @@ officeID: ObjectID("1234")
 ```
 
 **Response**
+```
+200(OK)
+```
+
+###Modify form response
+
+**Update**/api/office/:id/formResponses/form
+
+**Request:**
+```
+{
+officeID: ObjectID("1233")
+}
+```
+
+**Response:**
 ```
 200(OK)
 ```

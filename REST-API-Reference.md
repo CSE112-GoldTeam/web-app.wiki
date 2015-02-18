@@ -73,3 +73,17 @@ fields: [fieldObject]
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
 | `fields` | An array of fieldObjects represented the form associated with the busniness' form | ObjectID |
+
+###Send form response
+**PUT** `/api/business/:id/formResponses/form`
+**Request:**
+```
+{
+officeID: ObjectID("1234")
+}
+```
+
+**Response**
+```
+200(OK)
+```

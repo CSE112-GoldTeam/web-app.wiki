@@ -4,7 +4,7 @@ The api resources are organized as followed: the resource, its methods type with
 * [Business](#business)
    * [Configure a business](#configure-a-business)
 * [Forms](#forms)
-   * [Request a form](#configure-a-business)
+   * [Request a form](#send-form-response)
 
 ## Business
 ### Configure a business

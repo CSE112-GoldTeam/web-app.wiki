@@ -34,15 +34,13 @@ N/A
 
 **Request:**
 ```
-{
-officeID: ObjectID("1234")
-}
+N/A
 ```
 
 **Response**
 ```
 {
-fields: [fieldObject]
+   fields: [fieldObject]
 }
 ```
 
@@ -50,35 +48,94 @@ fields: [fieldObject]
 
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
-| `fields` | An array of fieldObjects represented the form associated with the busniness' form | ObjectID |
+| `fields` | An array of fieldObjects represented the form associated with the business' form | ObjectID |
+
+***
 
 ###Send form response
+**POST** `/api/office/:id/formResponses/form`
+
+**Request:**
+```
+{
+    employee: ObjectId("9585938934"),
+    appointment: ObjectId("438398498294"),
+    answers: [
+        {
+            label: "Name",
+            response: "John Doe"
+        },
+        {
+            label: "Gender",
+            response: "Female"
+        },
+        {
+            label: "Email",
+            response: "john.doe@example.com"
+        },
+        {
+            label: "Favorite Color",
+            response: "Blue"
+        }
+    ]
+}
+```
+**Response**
+```
+200(OK)
+```
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `employee` | Employee ID | ObjectId |
+| `appointment` | Appointment ID | ObjectId |
+
+***
+
+###Modify form response
+
 **PUT** `/api/office/:id/formResponses/form`
 
 **Request:**
 ```
 {
-officeID: ObjectID("1234")
-}
-```
-
-**Response**
-```
-200(OK)
-```
-
-###Modify form response
-
-**Update**/api/office/:id/formResponses/form
-
-**Request:**
-```
-{
-officeID: ObjectID("1233")
+    employee: ObjectId("9585938934"),
+    appointment: ObjectId("438398498294"),
+    answers: [
+        {
+            label: "Name",
+            response: "John Doe The Great"
+        }
+    ]
 }
 ```
 
 **Response:**
 ```
 200(OK)
+{
+    employee: ObjectId("9585938934"),
+    appointment: ObjectId("438398498294"),
+    answers: [
+        {
+            label: "Name",
+            response: "John Doe The Great"
+        },
+        {
+            label: "Gender",
+            response: "Female"
+        },
+        {
+            label: "Email",
+            response: "john.doe@example.com"
+        },
+        {
+            label: "Favorite Color",
+            response: "Blue"
+        }
+    ]
+}
 ```
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `var` | | |

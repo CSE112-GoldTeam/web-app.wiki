@@ -3,6 +3,8 @@ The api resources are organized as followed: the resource, its methods type with
 ## Table of Contents
 * [Business](#business)
    * [Configure a business](#configure-a-business)
+* [Forms](#forms)
+   * [Request a form](#configure-a-business)
 
 ## Business
 ### Configure a business

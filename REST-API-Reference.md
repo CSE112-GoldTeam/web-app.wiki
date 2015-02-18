@@ -57,9 +57,7 @@ N/A
 
 **Request:**
 ```
-{
-    employee: ObjectId("9585938934"),
-    appointment: ObjectId("438398498294"),
+{    
     answers: [
         {
             label: "Name",

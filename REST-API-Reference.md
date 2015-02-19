@@ -37,6 +37,108 @@ N/A
 | `var`    | description here                       | type     |
 
 
+
+## Account Management
+### View Account
+**GET** `/api/office/:id`
+
+**Request:**
+```
+N/A
+```
+**Response:**
+```
+200(OK)
+```
+
+***
+### Update/Modify Account
+**PUT** `/api/office/:id`
+
+**Request:**
+```
+{
+    business: ObjectId("9585938934"),
+    fields: [
+        {
+            email: "johndoe@johndoe.com",
+            fname: "John",
+            lname: "Doe",
+            password: "hello123",
+            registerToken: "jd-123"
+
+        }
+    ]
+}
+```
+
+
+
+**Response:**
+```
+200(OK)
+```
+
+**Parameters:**
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `email`    | User's email                       | String     |
+| `fname`   | (optional) User's first name                      | String   |
+| `lname`   | (optional) User's last name                       | String   |
+| `password`| User's password                        | String   |
+| `registerToken`| (optional) When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it. |String|
+
+
+***
+### Create Account
+**POST** `/api/office/:id`
+
+**Request:**
+```
+{
+    business: ObjectId("9585938934"),
+    fields: [
+        {
+            email: "johndoe@johndoe.com",
+            fname: "John",
+            lname: "Doe",
+            password: "hello123",
+            registerToken: "jd-123"
+
+        }
+    ]
+}
+```
+
+**Response:**
+```
+201(CREATED)
+```
+
+**Parameters:**
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `email`    | User's email                       | String     |
+| `fname`   | (optional) User's first name                      | String   |
+| `lname`   | (optional) User's last name                       | String   |
+| `password`| User's password                        | String   |
+| `registerToken`| (optional) When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it. |String|
+
+***
+### Delete Account
+**DELETE** `/api/office/:id`
+
+**Request:**
+```
+N/A
+```
+**Response:**
+```
+200(OK)
+```
+
 ##Forms
 ###Request a form
 **GET** `/api/office/:bid/form/`

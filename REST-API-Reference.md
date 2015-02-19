@@ -38,7 +38,7 @@ N/A
 
 
 
-## Account Management
+##  Employee Account Management
 ### View Account
 **GET** `/api/office/:id`
 

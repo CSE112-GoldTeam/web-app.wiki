@@ -137,3 +137,84 @@ N/A
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
 | `var` | | |
+
+
+##Confirmation
+###Retrieve Appointment Information
+**GET** `/api/business/appointment/:id/`
+
+**Request:**
+```
+N/A
+```
+
+**Response**
+```
+{
+   appointment
+}
+```
+
+**Parameters:**
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `appointment` | Appointment ID | ObjectID |
+
+***
+
+###Confirm appointment
+**POST** `/api/business/appointment/:id/`
+
+**Request:**
+```
+{    
+    answers: [
+        {
+            label: "Yes",
+            response: "Yes"
+        },
+        {
+            label: "No",
+            response: "No"
+        },
+    ]
+}
+```
+**Response**
+```
+200(OK)
+```
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `appointment` | Appointment ID | ObjectId |
+
+***
+
+###Reject Appointment
+
+**PUT** `/api/office/:id/formResponses/form`
+
+**Request:**
+```
+{    
+    answers: [
+        {
+            label: "Yes",
+            response: "Yes"
+        },
+        {
+            label: "No",
+            response: "No"
+        },
+    ]
+}
+```
+**Response**
+```
+200(OK)
+```
+
+| Name     | Description                            | Type     |
+| -------- | -------------------------------------- | -------- |
+| `appointment` | Appointment ID | ObjectId |

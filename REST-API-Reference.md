@@ -14,7 +14,7 @@ The api resources are organized as followed: the resource, its methods type with
 
 ## Business
 ### Configure a business
-**GET** `/api/business/:id`
+**GET** `/api/office/:id`
 
 **Request:**
 ```

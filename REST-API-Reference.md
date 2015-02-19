@@ -8,7 +8,7 @@ The api resources are organized as followed: the resource, its methods type with
    * [Send form response](#send-form-response)
    * [Modify form response](#modify-form-response)
 * [Confirmation](#confirmation)
-   * [Request a form](#retrieve-appointment-information)
+   * [Retrieve Appointment Information](#retrieve-appointment-information)
    * [Confirm Appointment](#confirm-appointment)
    * [Reject Appointment](#reject-appointment)
 

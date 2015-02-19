@@ -145,7 +145,7 @@ N/A
 
 ##Confirmation
 ###Retrieve Appointment Information
-**GET** `/api/business/appointment/:id/`
+**GET** `/api/office/appointment/:id/`
 
 **Request:**
 ```
@@ -168,7 +168,7 @@ N/A
 ***
 
 ###Confirm appointment
-**POST** `/api/business/appointment/:id/`
+**POST** `/api/office/appointment/:id/`
 
 **Request:**
 ```

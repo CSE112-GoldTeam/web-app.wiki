@@ -38,10 +38,12 @@ N/A
 ```
 ***
 ### Update/Modify Business Configuration
-**PUT** `/api/office/:id/config`
+```HTTP
+PUT /api/office/:id/config
+```
 
 **Request:**
-```
+```Javascript
 {    
     fields: [
         {

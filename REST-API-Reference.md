@@ -10,6 +10,11 @@ The api resources are organized as followed: the resource, its methods type with
    * [Update/Modify Account](#update-modify-account)
    * [Create Account](#create-account)
    * [Delete Account](#delete-account)
+* [Check-in](#checkin)
+   * [Submit Confirmation Code](#submit-confirmation-code)
+   * [Submit Identifying Details](#submit-identifying-details)
+   * [Confirm Identity](#confirm-identity)
+   * [Sign Disclosure Agreements](#sign-disclosure)
 * [Forms](#forms)
    * [Request a form](#request-a-form)
    * [Send form response](#send-form-response)
@@ -375,3 +380,69 @@ N/A
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
 | `appointment` | Appointment ID | ObjectId |
+
+## Check-In
+### Submit Confirmation code
+**GET** `/api/business/appointments/:conf_code
+
+**Request:**
+```
+/api/business/appointments/:conf_code
+```
+**Response:**
+```
+200(OK)
+```
+***
+### Submit Identifying Details
+**GET** `/api/business/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
+
+**Request:**
+```
+business: ObjectId("9585938934"),
+    fields: [
+        {
+            fname:"John",
+            lname:"Doe",
+            dob: "05/13/1965",
+        }
+    ]
+}
+```
+**Response:**
+```
+200(OK)
+```
+***
+###Confirm Identity
+**GET** /api/business/form/:id
+
+**Request:**
+```
+/api/business/form/:id
+```
+**Response**
+```
+200(OK)
+```
+***
+### Sign Disclosure Agreements
+**PUT** /api/business/appointments/:id/signature
+
+**Request:**
+```
+business: ObjectId("9585938934"),
+    fields: [
+        {
+            fname:"John",
+            lname:"Doe",
+            date: "05/13/1965",
+        }
+    ]
+}
+```
+**Response**
+```
+200(OK)
+```
+***

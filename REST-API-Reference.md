@@ -2,7 +2,9 @@
 The api resources are organized as followed: the resource, its methods type with a uri, an example request and response if any, and a description of its parameters.
 ## Table of Contents
 * [Business](#business)
-   * [Configure a business](#configure-a-business)
+   * [View Business Configuration](#view-business-configuration)
+   * [Update/Modify Business Configuration](#update-modify-business-configuration)
+   * [Sign-up Business](#sign-up-business)
 * [Employee](#empolyee)
    * [View Account](#view-account)
    * [Update/Modify Account](#update-modify-account)
@@ -18,8 +20,8 @@ The api resources are organized as followed: the resource, its methods type with
    * [Reject Appointment](#reject-appointment)
 
 ## Business
-### Configure a business
-**GET** `/api/office/:id`
+### View Business Configuration
+**GET** `/api/office/:id/config
 
 **Request:**
 ```
@@ -27,15 +29,38 @@ N/A
 ```
 **Response:**
 ```
-{  
-}
+200(OK)
 ```
+***
+### Update/Modify Business Configs.
+**PUT** /api/business/:id/config
+**Request:**
+```
+{
+    business: ObjectId("9585938934"),
+    fields: [
+        {
+            companyName:"GoldTeam",
+            username: "Golds",
+            password: "hello123",
+            email: "johndoe@johndoe.com",
+            phone: "934-034-3494",
+            logo: "/path/.jpg",
+            walkins: true
+        }
+    ]
+}
 **Parameters:**
 
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
-| `var`    | description here                       | type     |
-
+| `companyName`    | Name of the company            | string   |
+| `username`       | Username for the business      | string   |
+| `password`       | Password for login             | string   |
+| `email`          | Email of the company           | string   |
+| `phone`          | Phone number to connect        | string   |
+| `logo`           | Logo of the company a path to the image        | string   |
+| `walkins`        | Are walkins allowed            | Boolean  |
 
 
 ##  Employee Account Management

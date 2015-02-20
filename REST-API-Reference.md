@@ -26,7 +26,7 @@ The api resources are organized as followed: the resource, its methods type with
 
 ## Business
 ### View Business Configuration
-**GET** `/api/office/:id/config
+**GET** `/api/office/:id/config`
 
 **Request:**
 ```
@@ -37,13 +37,12 @@ N/A
 200(OK)
 ```
 ***
-### Update/Modify Business Configs.
-**PUT** /api/business/:id/config
+### Update/Modify Business Configuration
+**PUT** `/api/office/:id/config`
 
 **Request:**
 ```
-{
-    business: ObjectId("9585938934"),
+{    
     fields: [
         {
             companyName:"GoldTeam",
@@ -71,11 +70,23 @@ N/A
 
 ***
 ### Sign-up Business
-**POST** /api/business/
+**POST** `/api/office/`
 
 **Request:**
 ```
-/api/business/
+{    
+    fields: [
+        {
+            companyName:"GoldTeam",
+            username: "Golds",
+            password: "hello123",
+            email: "johndoe@johndoe.com",
+            phone: "934-034-3494",
+            logo: "/path/.jpg",
+            walkins: true
+        }
+    ]
+}
 ```
 **Parameters:**
 
@@ -108,8 +119,7 @@ N/A
 
 **Request:**
 ```
-{
-    business: ObjectId("9585938934"),
+{   
     fields: [
         {
             email: "johndoe@johndoe.com",
@@ -147,8 +157,7 @@ N/A
 
 **Request:**
 ```
-{
-    business: ObjectId("9585938934"),
+{    
     fields: [
         {
             email: "johndoe@johndoe.com",
@@ -247,7 +256,7 @@ N/A
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
 | `employee` | Employee ID | ObjectId |
-| `appointment` | Appointment ID | ObjectId |
+| `id` | Appointment ID | ObjectId |
 
 ***
 
@@ -298,7 +307,8 @@ N/A
 
 | Name     | Description                            | Type     |
 | -------- | -------------------------------------- | -------- |
-| `var` | | |
+| `employee` | Employee ID | ObjectId |
+| `id` | Appointment ID | ObjectId |
 
 
 ##Confirmation

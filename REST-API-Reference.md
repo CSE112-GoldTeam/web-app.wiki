@@ -34,6 +34,7 @@ N/A
 ***
 ### Update/Modify Business Configs.
 **PUT** /api/business/:id/config
+
 **Request:**
 ```
 {
@@ -50,18 +51,50 @@ N/A
         }
     ]
 }
+```
 **Parameters:**
 
-| Name     | Description                            | Type     |
-| -------- | -------------------------------------- | -------- |
-| `companyName`    | Name of the company            | string   |
-| `username`       | Username for the business      | string   |
-| `password`       | Password for login             | string   |
-| `email`          | Email of the company           | string   |
-| `phone`          | Phone number to connect        | string   |
+| Name             | Description                                    | Type     |
+| -----------------| ---------------------------------------------- | -------- |
+| `companyName`    | Name of the company                            | string   |
+| `username`       | Username for the business                      | string   |
+| `password`       | Password for login                             | string   |
+| `email`          | Email of the company                           | string   |
+| `phone`          | Phone number to connect                        | string   |
 | `logo`           | Logo of the company a path to the image        | string   |
-| `walkins`        | Are walkins allowed            | Boolean  |
+| `walkins`        | Are walkins allowed                            | Boolean  |
 
+***
+### Sign-up Business
+**POST** /api/business/
+**Request:**
+```
+{
+    business: ObjectId("9585938934"),
+    fields: [
+        {
+            companyName:"GoldTeam",
+            username: "Golds",
+            password: "hello123",
+            email: "johndoe@johndoe.com",
+            phone: "934-034-3494",
+            logo: "/path/.jpg",
+            walkins: true
+        }
+    ]
+}
+```
+**Parameters:**
+
+| Name             | Description                                    | Type     |
+| -----------------| ---------------------------------------------- | -------- |
+| `companyName`    | Name of the company                            | string   |
+| `username`       | Username for the business                      | string   |
+| `password`       | Password for login                             | string   |
+| `email`          | Email of the company                           | string   |
+| `phone`          | Phone number to connect                        | string   |
+| `logo`           | Logo of the company a path to the image        | string   |
+| `walkins`        | Are walkins allowed                            | Boolean  |
 
 ##  Employee Account Management
 ### View Account

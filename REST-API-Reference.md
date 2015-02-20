@@ -67,22 +67,10 @@ N/A
 ***
 ### Sign-up Business
 **POST** /api/business/
+
 **Request:**
 ```
-{
-    business: ObjectId("9585938934"),
-    fields: [
-        {
-            companyName:"GoldTeam",
-            username: "Golds",
-            password: "hello123",
-            email: "johndoe@johndoe.com",
-            phone: "934-034-3494",
-            logo: "/path/.jpg",
-            walkins: true
-        }
-    ]
-}
+/api/business/
 ```
 **Parameters:**
 

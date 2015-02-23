@@ -6,7 +6,8 @@
 * **password:** `String`
 * **email:** `String`
 * **phone:** `String`
-* **logo:** `String` path to image file
+* **disclosure:** `String`
+* **logo:** `String` *(optional)* path to image file
 * **walkins:** `Boolean`
 
 ## employees

@@ -24,6 +24,7 @@
 * **date:** `Date`
 * **fname:** `String`
 * **lname:** `String`
+* **dob:** 'String' (must be in MM/DD/YYYY format)
 * **email:** `String`
 * **state:** `String` see [states](#states) for possible values
 * **confirmationCode:** `String`

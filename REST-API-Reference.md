@@ -1,5 +1,5 @@
 # REST API Reference [DEPRECATED]
-###See the new api [here](http://alexhgian.github.io/cse112-dynamic-rest-documenter/)!
+###See the new api docs [here](http://alexhgian.github.io/cse112-dynamic-rest-documenter/)!
 
 The api resources are organized as followed: the resource, its methods type with a uri, an example request and response if any, and a description of its parameters.
 ## Table of Contents

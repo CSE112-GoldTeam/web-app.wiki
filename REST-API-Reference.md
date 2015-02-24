@@ -395,11 +395,11 @@ N/A
 
 ## Check-In
 ### Submit Confirmation code
-**GET** `/api/business/appointments/:conf_code
+**GET** `/api/office/appointments/:conf_code
 
 **Request:**
 ```
-/api/business/appointments/:conf_code
+/api/office/appointments/:conf_code
 ```
 **Response:**
 ```
@@ -407,7 +407,7 @@ N/A
 ```
 ***
 ### Submit Identifying Details
-**GET** `/api/business/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
+**GET** `/api/office/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
 
 **Request:**
 ```
@@ -427,11 +427,11 @@ business: ObjectId("9585938934"),
 ```
 ***
 ###Confirm Identity
-**GET** /api/business/form/:id
+**GET** /api/office/form/:id
 
 **Request:**
 ```
-/api/business/form/:id
+/api/office/form/:id
 ```
 **Response**
 ```
@@ -439,7 +439,7 @@ business: ObjectId("9585938934"),
 ```
 ***
 ### Sign Disclosure Agreements
-**PUT** /api/business/appointments/:id/signature
+**PUT** /api/office/appointments/:id/signature
 
 **Request:**
 ```

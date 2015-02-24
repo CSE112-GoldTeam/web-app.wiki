@@ -430,7 +430,7 @@ GET /api/office/appointments/:conf_code
 ***
 ### Submit Identifying Details
 ```HTTP
-GET /api/office/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
+GET /api/office/appointments?fname={fname}&lname={lname}
 ```
 
 **Request:**
@@ -447,7 +447,9 @@ business: ObjectId("9585938934"),
 ```
 **Response:**
 ```
-200(OK)
+{
+   fileds : [fieldObjects]
+}
 ```
 ***
 ###Confirm Identity

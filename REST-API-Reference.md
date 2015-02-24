@@ -4,7 +4,7 @@ The api resources are organized as followed: the resource, its methods type with
 * [Business](#business)
    * [View Business Configuration](#view-business-configuration)
    * [Update/Modify Business Configuration](#updatemodify-business-configuration)
-   * [Sign-up Business](#sign-up-business)
+   * [Sign-up Business (NOT FOR MOBILE)](#sign-up-business)
 * [Employee](#empolyee)
    * [View Account](#view-account)
    * [Update/Modify Account](#update-modify-account)

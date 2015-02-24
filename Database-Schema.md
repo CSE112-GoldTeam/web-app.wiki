@@ -1,4 +1,5 @@
 # Schema Definition
+Note that every document has a unique field called `_id` used to identify it.
 
 ## businesses
 * **companyName:** `String`

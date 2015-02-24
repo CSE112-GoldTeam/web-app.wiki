@@ -61,7 +61,7 @@ Since the `forms` and `formResponses` collection are a bit complex here is an ex
         business: ObjectId("948943204910"),
         fields: [
                 {
-                        type: "textbox",
+                        type: "textfield",
                         label: "Name"
                 },
                 {
@@ -70,7 +70,7 @@ Since the `forms` and `formResponses` collection are a bit complex here is an ex
                         options: ["Male", "Female"]
                 },
                 {
-                        type: "textbox",
+                        type: "textfield",
                         label: "Email"
                 },
                 {

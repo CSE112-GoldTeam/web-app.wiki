@@ -26,7 +26,9 @@ The api resources are organized as followed: the resource, its methods type with
 
 ## Business
 ### View Business Configuration
-**GET** `/api/office/:id/config`
+```HTTP
+GET /api/office/:id/config
+```
 
 **Request:**
 ```
@@ -72,7 +74,9 @@ PUT /api/office/:id/config
 
 ***
 ### Sign-up Business
-**POST** `/api/office/`
+```HTTP
+POST /api/office/
+```
 
 **Request:**
 ```
@@ -104,7 +108,9 @@ PUT /api/office/:id/config
 
 ##  Employee Account Management
 ### View Account
-**GET** `/api/office/:id`
+```HTTP
+GET /api/office/:id
+```
 
 **Request:**
 ```
@@ -117,7 +123,9 @@ N/A
 
 ***
 ### Update/Modify Account
-**PUT** `/api/office/:id`
+```HTTP
+PUT /api/office/:id
+```
 
 **Request:**
 ```
@@ -155,7 +163,9 @@ N/A
 
 ***
 ### Create Account
-**POST** `/api/office/:id`
+```HTTP
+POST /api/office/:id
+```
 
 **Request:**
 ```
@@ -190,7 +200,9 @@ N/A
 
 ***
 ### Delete Account
-**DELETE** `/api/office/:id`
+```HTTP
+DELETE /api/office/:id
+```
 
 **Request:**
 ```
@@ -203,8 +215,9 @@ N/A
 
 ##Forms
 ###Request a form
-**GET** `/api/office/:bid/form/`
-
+```HTTP
+GET /api/office/:bid/form/
+```
 **Request:**
 ```
 N/A
@@ -226,7 +239,9 @@ N/A
 ***
 
 ###Send form response
-**POST** `/api/office/:id/formResponses/form`
+```HTTP
+POST /api/office/:id/formResponses/form
+```
 
 **Request:**
 ```
@@ -263,8 +278,9 @@ N/A
 ***
 
 ###Modify form response
-
-**PUT** `/api/office/:id/formResponses/form`
+```HTTP
+PUT /api/office/:id/formResponses/form
+```
 
 **Request:**
 ```
@@ -315,7 +331,9 @@ N/A
 
 ##Confirmation
 ###Retrieve Appointment Information
-**GET** `/api/office/appointment/:id/`
+```HTTP
+GET /api/office/appointment/:id/
+```
 
 **Request:**
 ```
@@ -338,8 +356,9 @@ N/A
 ***
 
 ###Confirm appointment
-**POST** `/api/office/appointment/:id/`
-
+```HTTP
+POST /api/office/appointment/:id/
+```
 **Request:**
 ```
 {    
@@ -366,8 +385,9 @@ N/A
 ***
 
 ###Reject Appointment
-
-**PUT** `/api/office/:id/formResponses/form`
+```HTTP
+PUT /api/office/:id/formResponses/form
+```
 
 **Request:**
 ```
@@ -395,7 +415,9 @@ N/A
 
 ## Check-In
 ### Submit Confirmation code
-**GET** `/api/office/appointments/:conf_code
+```HTTP
+GET /api/office/appointments/:conf_code
+```
 
 **Request:**
 ```
@@ -407,7 +429,9 @@ N/A
 ```
 ***
 ### Submit Identifying Details
-**GET** `/api/office/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
+```HTTP
+GET /api/office/appointments?filters=fname::{fname}|lname::{lname}|dob::{dob}
+```
 
 **Request:**
 ```
@@ -427,7 +451,9 @@ business: ObjectId("9585938934"),
 ```
 ***
 ###Confirm Identity
-**GET** /api/office/form/:id
+```HTTP
+GET /api/office/form/:id
+```
 
 **Request:**
 ```
@@ -439,7 +465,9 @@ business: ObjectId("9585938934"),
 ```
 ***
 ### Sign Disclosure Agreements
-**PUT** /api/office/appointments/:id/signature
+```HTTP
+PUT /api/office/appointments/:id/signature
+```
 
 **Request:**
 ```

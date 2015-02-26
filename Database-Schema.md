@@ -11,6 +11,13 @@ Note that every document has a unique field called `_id` used to identify it.
 * **logo:** `String` *(optional)* path to image file
 * **walkins:** `Boolean`
 
+## mobileTokens
+* **business:** `ObjectId`
+* **employee:** `ObjectId` Employee who authorized this device
+* **name:** `String` 
+
+Note: The `_id` acts as the auth token
+
 ## employees
 * **business:** `ObjectId`
 * **email:** `String`

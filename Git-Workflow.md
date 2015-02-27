@@ -48,3 +48,6 @@ Now that they have a shared branch here's how they work on it together:
 3. X commits those files with `git commit -m 'commit messages goes here'`
 4. X pushes their changes to Github with `git push origin branch-name`
 5. Y gets X's updates with `git pull` and resolves any merge issues (see [here](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) for help on how to do that)
+
+# Using Forks
+[The Github Guide](https://help.github.com/articles/fork-a-repo/)

@@ -41,7 +41,8 @@ Note: The `_id` acts as the auth token
 1. **scheduled:** The person has an appointment in the future but has not yet shown up in the office.
 2. **formDone:** The person has completed the custom form by the office and only needs a signature to finish checking in.
 3. **checkedIn:** The person has finished the custom form by the office and has signed the disclosure agreement. Their form response can now be viewed and they are ready to be roomed.
-4. **roomed:** The patient is now in a room. After this point, we don't really care about them.
+4. **roomed:** The patient is now in a room.
+5. **done:** The patient's appointment is over. After this point, we don't really care about them.
 
 ## forms
 * **business:** `ObjectId`

@@ -77,7 +77,8 @@ These use cases deal with actions only done by a business.
 **Use Case**: Employees are sent an email to activate their account along with a temporary password 
 
 **Brief**: Employees received an email with email address they specified to use in the sign up process. 
-Postconditions: An email with instructions and temporary password for account activation are provided and sent to employees. 
+
+**Postconditions:** An email with instructions and temporary password for account activation are provided and sent to employees. 
 
 **Preconditions**: Employees has finished the sign up procedure. 
 
@@ -102,6 +103,25 @@ Postconditions: An email with instructions and temporary password for account ac
 * User clicks "Save" button and is redirected to [Office Configuration](#office-configuration)
 
 **Other:** N/A
+
+
+## Upload Company Logo
+**Use Case:** Company goes into config page and changes company logo
+
+**Brief:** <https://projects.invisionapp.com/share/TR220C7KB#/screens/59524482>
+
+**Brief:** Business administrator navigates to business configuration page and changes company logo setting to one of the default presets provided by RoboBetty or uploads a personal image file to be used as logo image.
+
+**Preconditions:** N/A
+
+** Postconditions:** Any change to company logo image is saved and updated
+
+**Workflow:**
+* Business administrator navigates to business configuration page
+* Locate "Change Company Logo" section and:
+    * Select one of the default preset images provided by RoboBetty or
+    * Choose upload image, select image file from directory, and upload
+* Submit
 
 
 ## Notification to Employee after Client Check-in

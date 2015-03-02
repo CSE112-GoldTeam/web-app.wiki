@@ -122,6 +122,21 @@ These use cases deal with actions only done by a business.
 * Submit
 
 
+## Customize Forms
+**Use Case:** Company can customize forms that the patient fills out
+
+**Brief:** Business administrator navigates to admin dashboard and edits the forms.
+
+**Preconditions**: Must be an administrator
+
+**Postconditions**: Any change to a form is updated. New forms are created.
+
+**Workflow:**
+* Business administrator navigates to business configuration page
+* Locate "Edit Form" or "New Form"
+    * Add, edit, update fields in the form
+* Click submit
+
 ## Notification to Employee after Client Check-in
 
 **Purpose:** Employee Dashboard gets Updated and Notification is Sent per Employee’s Account Preferences 

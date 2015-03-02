@@ -133,7 +133,7 @@ These use cases deal with actions only done by a business.
 
 **Workflow:**
 * Business administrator navigates to business configuration page
-* Locate "Edit Form" or "New Form"
+* Click on "Edit Form" or "New Form"
     * Add, edit, update fields in the form
 * Click submit
 

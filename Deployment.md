@@ -4,11 +4,13 @@
 
 # Gulp
 
-### gulp
+### Main Commands
+
+``gulp
 * 
 
-### gulp test
+``gulp test
 * 
 
-### gulp stage --test [stage number]
+``gulp stage --test [stage number]
 * 

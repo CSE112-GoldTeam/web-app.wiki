@@ -6,11 +6,11 @@
 
 ### Main Commands
 
-``gulp
+``gulp``
 * 
 
-``gulp test
+``gulp test``
 * 
 
-``gulp stage --test [stage number]
+``gulp stage --test [stage number]``
 * 

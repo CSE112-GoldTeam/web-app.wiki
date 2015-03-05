@@ -1,11 +1,12 @@
-## Overall Structure
+## Overview
 ```
 TODO
 ```
 ## Routing structure
 ```
-├── app.js              - The heart of the application
+├── app.js              - Simply requires('./routes') to know all about the routing
 └── routes              - Folder containing routes
+    ├── index.js        - requires all routes from the webapp and api folder
     ├── webapp          - Routes for web app
     │   ├── business    
     │   ├── checkin     

@@ -2,7 +2,7 @@
 ```
 TODO
 ```
-## Routing structure
+## Routing Structure
 ```
 ├── app.js              - Simply requires('./routes') to know all about the routing
 └── routes              - Folder containing routes

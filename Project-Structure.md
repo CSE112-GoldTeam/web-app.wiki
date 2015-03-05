@@ -1,4 +1,4 @@
-##App Structure
+## Structure for the Webapp and REST API
 ```
 ├── app.js
 └── routes

@@ -5,17 +5,20 @@
 ###Currently Setup Heroku environments:
 
 **ireceptionist (robobetty)**
-* 
+* the environment for the production ready code
+* the production ready code comes from robobetty-dev once the managers and architects believe it's ready
+* has new relic (monitoring) and mongolab addons
 
 **robobetty-dev**
-* 
+* the environment currently in development
+* this code has been confirmed by the managers and where QA will do basic testing before being pushed to production
+* has new relic (monitoring) and mongolab addons
 
-**robobetty-test'n'**
+**robobetty-test[1,2,3]**
 * 
 
 **cse112-deployment-sandbox**
 * 
-
 
 # Gulp
 

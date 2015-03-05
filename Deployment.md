@@ -18,6 +18,7 @@
 * NOTE: there are important prerequisites to this command working.  
     - you must run `heroku login` and be authenticated first
     - you must be authenticated within git and be able to push without manually entering username/password
+    - you must have committed your code first
     - you must be in your application root directory
 
 ``gulp mongodump``

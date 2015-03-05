@@ -1,6 +1,6 @@
 # Codeship (CI)
 
-[ ![Codeship Status for timothyk7/web-app](https://codeship.com/projects/0f14c130-921e-0132-7271-668629e00ab9/status?branch=master)](https://codeship.com/projects/61808)
+[ ![Codeship Status for CSE112-GoldTeam/web-app](https://codeship.com/projects/9df65660-88a3-0132-d13f-02ce2f7c7d8a/status?branch=master)](https://codeship.com/projects/59497)
 
 ### Pipeline for Main Application
 _the pipeline that will deploy to dev and prod environments_

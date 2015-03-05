@@ -6,7 +6,7 @@ TODO
 ```
 ├── app.js              - Simply requires('./routes') to get all routes
 └── routes              - Folder containing routes
-    ├── index.js        - requires all routes from the webapp and api folder
+    ├── index.js        - Requires all routes from the webapp and api folder
     ├── webapp          - Routes for web app
     │   ├── business    
     │   ├── checkin     

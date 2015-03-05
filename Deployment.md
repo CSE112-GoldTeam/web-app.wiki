@@ -25,11 +25,11 @@
 ``gulp mongodump``
 * this command backups the current local mongodb database in a dump folder
 * NOTE: there are important prerequisites to this command working.  
-    - you must have mongodb currently running
+    - you must have mongodb currently running (``gulp`` does meet prereq. since db is auto started)
 
 ``gulp mongorestore``
 * this command restores the current local mongodb database from the dump folder
 * NOTE: there are important prerequisites to this command working.  
-    - you must have mongodb currently running
+    - you must have mongodb currently running (``gulp`` does meet prereq. since db is auto started)
 
 ### Helper Commands

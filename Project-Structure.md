@@ -1,4 +1,8 @@
-## Structure for the web app and REST API
+## OVerall Structure
+```
+TODO
+```
+## Routing structure
 ```
 ├── app.js              - The heart of the application
 └── routes              - Folder containing routes

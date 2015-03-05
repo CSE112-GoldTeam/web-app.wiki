@@ -1,15 +1,14 @@
-## Structure for the Webapp and REST API
+## Structure for the web app and REST API
 ```
-├── app.js
-└── routes
-    ├── webapp
-    │   ├── business
-    │   ├── checkin
-    │   ├── signature
-    │   └── auth
-    └── api
-        ├── auth
-        ├── form
-        └── appointment
-    
+├── app.js              - The heart of the application
+└── routes              - Folder containing routes
+    ├── webapp          - Routes for web app
+    │   ├── business    
+    │   ├── checkin     
+    │   ├── signature   
+    │   └── auth        
+    └── api             - Routes for REST API
+        ├── auth        
+        ├── form        
+        └── appointment 
 ```

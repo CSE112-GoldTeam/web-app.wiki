@@ -1,4 +1,4 @@
-## OVerall Structure
+## Overall Structure
 ```
 TODO
 ```

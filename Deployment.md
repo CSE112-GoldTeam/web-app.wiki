@@ -2,6 +2,7 @@
 
 ### Pipeline for Main Application
 _the pipeline that will deploy to dev and prod environments_
+
 **Testing**
 * 
 
@@ -13,6 +14,7 @@ _the pipeline that will deploy to dev and prod environments_
 
 ## Pipeline for Deployment
 _the pipeline that will deploy to sandbox for deployment team to test_
+
 **Testing**
 * 
 

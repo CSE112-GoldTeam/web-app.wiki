@@ -1,5 +1,27 @@
 # Codeship
 
+### Pipeline for Main Application
+_the pipeline that will deploy to dev and prod environments_
+**Testing**
+* 
+
+**Deployment**
+* 
+
+**Environment Variables**
+* 
+
+## Pipeline for Deployment
+_the pipeline that will deploy to sandbox for deployment team to test_
+**Testing**
+* 
+
+**Deployment**
+* 
+
+**Environment Variables**
+* 
+
 # Heroku
 
 ###Currently Setup Heroku environments:

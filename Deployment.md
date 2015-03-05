@@ -7,10 +7,11 @@
 ### Main Commands
 
 ``gulp``
-* 
+* this command starts the application and mongodb for localhost.
+* this command handles auto refreshing of the webpage if a developer makes a changes to a file
 
 ``gulp test``
-* 
+* this command runs the karma test for the current application
 
 ``gulp stage``
 * this command deploys the code from your local branch into one of three staging environments [1,2,3]
@@ -22,9 +23,13 @@
     - you must be in your application root directory
 
 ``gulp mongodump``
-* 
+* this command backups the current local mongodb database in a dump folder
+* NOTE: there are important prerequisites to this command working.  
+    - you must have mongodb currently running
 
 ``gulp mongorestore``
-* 
+* this command restores the current local mongodb database from the dump folder
+* NOTE: there are important prerequisites to this command working.  
+    - you must have mongodb currently running
 
 ### Helper Commands

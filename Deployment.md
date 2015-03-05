@@ -1,4 +1,6 @@
-# Codeship
+# Codeship (CI)
+
+[ ![Codeship Status for timothyk7/web-app](https://codeship.com/projects/0f14c130-921e-0132-7271-668629e00ab9/status?branch=master)](https://codeship.com/projects/61808)
 
 ### Pipeline for Main Application
 _the pipeline that will deploy to dev and prod environments_

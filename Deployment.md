@@ -2,6 +2,14 @@
 
 # Heroku
 
+###Currently Setup Heroku environments:
+
+**ireceptionist (robobetty)**
+**robobetty-dev**
+**robobetty-test'n'**
+**cse112-deployment-sandbox**
+
+
 # Gulp
 
 ### Main Commands

@@ -1,6 +1,7 @@
-# Codeship (CI)
-
+# Codeship
 [ ![Codeship Status for CSE112-GoldTeam/web-app](https://codeship.com/projects/9df65660-88a3-0132-d13f-02ce2f7c7d8a/status?branch=master)](https://codeship.com/projects/59497)
+
+_used for continues integration and deployment of the app to heroku_
 
 ### Pipeline for Main Application
 _the pipeline that will deploy to dev and prod environments_
@@ -27,6 +28,8 @@ _the pipeline that will deploy to sandbox for deployment team to test_
 * 
 
 # Heroku
+
+_where the application is hosted_
 
 ###Currently Setup Heroku environments:
 
@@ -59,6 +62,8 @@ _the pipeline that will deploy to sandbox for deployment team to test_
 * used for monitoring the current application in dev and prod environments
 
 # Gulp
+
+_script for automating tasks such as builds and testing_
 
 ### Main Commands
 

@@ -2,3 +2,4 @@ Since this project might someday be inherited by another CSE112 class someday it
 
 * **Mobile API and Web API:** Since mobile and web use different sorts of authentication (tokens vs cookies, respectively) we are separating the APIs.
 * **brushscript.ttf:** We couldn't get ImageMagick to find system fonts so we just put the font in the main folder.
+* **No Partials:** At the time of writing, Hogan with Express does not support partial templates (where you can include a template within another). If you really need them I would recommend switching the templating engine over to Jade

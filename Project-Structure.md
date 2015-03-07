@@ -18,7 +18,7 @@ TODO
         ├── form        
         └── appointment 
 ```
-An example component in `routes/api` or `routes/webapp`
+An example component in `routes/api` or `routes/webapi`
 ```
 business  
 ├── index.js                - Routes

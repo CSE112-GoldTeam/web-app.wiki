@@ -7,12 +7,12 @@ TODO
 ├── app.js              - Simply requires('./routes') to get all routes
 └── routes              - Folder containing routes
     ├── index.js        - Requires all routes from the webapp and api folder
-    ├── webapi
     ├── webapp          - Routes for web app
     │   ├── business    
     │   ├── checkin     
     │   ├── signature   
     │   └── auth        
+    ├── webapi          - Routes for the web app api
     └── api             - Routes for REST API
         ├── auth        
         ├── form        

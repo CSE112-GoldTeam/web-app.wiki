@@ -12,7 +12,7 @@ TODO
     │   ├── checkin     
     │   ├── signature   
     │   └── auth        
-    ├── webapi          - Routes for the web app api
+    ├── webapi          - Routes for the web app API
     └── api             - Routes for REST API
         ├── auth        
         ├── form        

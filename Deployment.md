@@ -75,7 +75,7 @@ _script for automating tasks such as builds and testing_
 * this command runs the karma test for the current application
 
 ``gulp stage``
-* this command deploys the code from your local branch into one of three staging environments [1,2,3]
+* this command deploys the code from your local branch into one of three staging environments [1,2,3], after running unit tests
 * this command takes an optional `--test stage_number_here` flag from which a specific environment can be deployed.  With no arguments this command will always default to the first staging environment. 
 * NOTE: there are important prerequisites to this command working 
     - you must run `heroku login` and be authenticated first

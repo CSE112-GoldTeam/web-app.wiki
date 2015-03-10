@@ -10,6 +10,13 @@ Note that every document has a unique field called `_id` used to identify it.
 * **disclosure:** `String`
 * **logo:** `String` *(optional)* path to image file
 * **walkins:** `Boolean`
+* **style:** `Style Object`
+
+### Style Object
+* **buttonBgColor:** `String` Hex color code (e.g. "#F0F0F0")
+* **buttonTextColor:** `String` Hex color code (e.g. "#F0F0F0")
+* **containerBgColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
+* **containerFontColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
 
 ## mobileTokens
 * **business:** `ObjectId`

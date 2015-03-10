@@ -3,9 +3,30 @@ The style used to document our app.
 ##Method Documentation
 
 ```
-function DoSomething() {
-    var myVar = 0;
-    myVar++;
-    return myVar;
+/**
+ * Takes an HTTP Basic Auth String and returns the username and password parts of it.
+ *
+ * @param authString The auth string with "Basic " already removed from beginning,
+ * @returns {Object|Boolean} An object with fields `email` and `password` or the value `false`
+ * indicating that the auth string is not valid.
+ */
+function decodeAuthString(authString) {
+    var buffer = new Buffer(authString, 'base64');
+    var s = buffer.toString();
+
+    //Split into 2 parts at the first instance of the : . We know that the first
+    //: will be the separator since emails cannot contain ports
+    var parts = s.split(':');
+    //If it doesn't have two parts it's an error
+    if (parts.length < 2) {
+        return false;
+    }
+    var email = parts[0];
+    var password = parts.slice(1).join(':');
+
+    return {
+        email: email,
+        password: password
+    };
 }
 ```

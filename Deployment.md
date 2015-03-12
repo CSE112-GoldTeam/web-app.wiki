@@ -128,8 +128,8 @@ gulp command - <Not needed, combined as “gulp build” with other plugin>
 
 
 All together (What you actually need to do):
-1: 'gulp build' - create a build folder where holds all the minified version of each file
-2: 'gulp build-concat' - create a build folder where holds all the concat and minified version of each file
+``gulp build`` - create a build folder where holds all the minified version of each file
+``gulp build-concat`` - create a build folder where holds all the concat and minified version of each file
 
 ----------------------------------------------------------------------------
 

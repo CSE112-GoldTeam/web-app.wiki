@@ -93,6 +93,47 @@ _script for automating tasks such as builds and testing_
 * NOTE: there are important prerequisites to this command working
     - you must have mongodb currently running (``gulp`` does meet prereq. since db is auto started)
 
+
+
+----------------------------------------------------------------------------
+
+gulp-util - adds functionality for logging and coloring console output. etc.
+detail wiki - http://browsenpm.org/package/gulp-util
+gulp command - <Not needed>
+
+
+gulp-clean - clean up the folder that you want to remove for testing purpose
+detail wiki - http://browsenpm.org/package/gulp-clean
+gulp command - gulp clean
+
+
+gulp-concat - tool that helps to combine multiple javascript files into one file (useful when no function conflicts)
+detail wiki - https://github.com/wearefractal/gulp-concat
+gulp command - <Not needed, combined as “gulp build-concat” with other plugin>
+
+
+gulp-uglify - tool to make the file without any line break in order to minimize the file size (improve network transfer).
+detail wiki - https://github.com/terinjokes/gulp-uglify
+gulp command - <Not needed, combined as “gulp build” with other plugin>
+
+
+gulp-rename - tool to rename a minified version of file in order to keep both source and result files
+detail wiki - https://github.com/hparra/gulp-rename
+gulp command - <Not needed, combined as “gulp build” with other plugin>
+
+
+gulp-minify-css - tool to minify css files in order to minimize the file size (improve network transfer).
+detail wiki - https://www.npmjs.com/package/gulp-minify-css
+gulp command - <Not needed, combined as “gulp build” with other plugin>
+
+
+All together (What you actually need to do):
+1: 'gulp build' - create a build folder where holds all the minified version of each file
+2: 'gulp build-concat' - create a build folder where holds all the concat and minified version of each file
+
+----------------------------------------------------------------------------
+
+
 ### Helper Commands
 
 ``gulp nodemon``

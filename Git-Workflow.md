@@ -19,7 +19,7 @@ When developing you'll be using feature branches. This is the workflow you'll be
 8. If there is anything you need to change then make those changes locally and commit them (otherwise skip to step 11).
 9. `git push origin branch-name` will push your local changes to Github (we leave out `-u` since your local branch already exists on Github).
 10. Repeat steps 7-9 until your team lead says your work is ready to merge.
-11. `git merge origin/develop` will bring your branch up-to-date with any changes made on the develop branch since you started.
+11. `git fetch` and then `git merge origin/develop` will bring your branch up-to-date with any changes made on the develop branch since you started.
 12. Fix any merge errors
 13. `git push origin branch-name` to push you local changes to Github
 14. Click the "Merge Pull Request" button to push your code into the develop branch

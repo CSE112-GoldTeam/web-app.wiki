@@ -129,7 +129,13 @@ _script for automating tasks such as builds and testing_
 
 * All together (What you actually need to do):
     - ``gulp build`` - create a build folder where holds all the minified version of each file
+        - all javascript files from the ``./public/javascripts`` directory will be minified into ``./build``
+            - ``example.js`` will become ``example.min.js`` in ``build`` directory
+        - all stylesheet files from the ``./public/stylesheets`` directory will be minified into ``./build``
+            - ``example.css`` will become ``example.min.css`` in ``build`` directory
     - ``gulp build-concat`` - create a build folder where holds all the concat and minified version of each file
+        - same as ``gulp build`` but files will be stored in ``concat`` directory under ``build``
+        - all javascript files will become one file called ``vendor.js`` and the minified version ``vendor.min.js``
 
 ----------------------------------------------------------------------------
 

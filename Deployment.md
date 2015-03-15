@@ -152,6 +152,11 @@ _script for automating tasks such as builds and testing_
     - detail wiki - https://www.npmjs.com/package/gulp-jshint
     - gulp command - ``Not needed, combined as “gulp build” with other plugin``
 
+* check-pages - plugin that has options to check web application for working links and resources
+    - detail wiki - https://www.npmjs.com/package/check-pages
+    - gulp command - ``Not needed, runs as dependency for other plugin``
+
+
 * gulp-load-plugins - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
     - detail wiki - https://www.npmjs.com/package/gulp-load-plugins
     - gulp command - ``Not needed, combined as “gulp build” with other plugin``

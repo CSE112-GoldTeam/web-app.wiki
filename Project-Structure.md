@@ -1,7 +1,10 @@
 ## Overview
 ```
-├── app.js              - Simply requires('./routes') to get all routes
-└── routes
+├── app.js     - The main application
+├── view       - Hogan views
+├── public     - Public static files
+├── auth       - Authentication library
+└── routes     - App routing for web api, mobile api, and mobile pages
 ```
 ## Routing Structure
 ```

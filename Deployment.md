@@ -177,10 +177,10 @@ _script for automating tasks such as builds and testing_
 ### Helper Commands
 
 ``gulp nodemon``
-* this helper command is basically ``npm start``.  Once completed, starts browser-sync.
+* this helper task starts an application instance which reboots upon detecting any changes in the server-side/front-end javascript code.  Runs simultaneously with the browser-sync task described below.
 
 ``gulp browser-sync``
-* this helper method handles the auto refresh for the webpage on localhost
+* this helper task watches the front-end HTML/CSS files and refreshes the web-page immediately upon any changes, without restarting the server.
 
 ``gulp mongostart``
 * this helper method is basically ``mongod --dbpath db``

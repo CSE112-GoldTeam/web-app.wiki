@@ -31,7 +31,7 @@ Note: The `_id` acts as the auth token
 * **lname:** `String` *(optional)*
 * **password:** `String`
 * **phone:** `String` Format is 1234567890, does not include dashes.
-* **isAdmin:** `Boolean`
+* **Admin:** `Boolean`
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
@@ -46,7 +46,7 @@ Note: The `_id` acts as the auth token
 * **email:** `String`
 * **state:** `String` see [states](#states) for possible values
 * **confirmationCode:** `String`
-* **admin::** `Boolean`
+
 
 #### states
 1. **scheduled:** The person has an appointment in the future but has not yet shown up in the office.

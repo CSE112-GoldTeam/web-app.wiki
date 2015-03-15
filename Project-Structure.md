@@ -1,6 +1,7 @@
 ## Overview
 ```
-TODO
+├── app.js              - Simply requires('./routes') to get all routes
+└── routes
 ```
 ## Routing Structure
 ```

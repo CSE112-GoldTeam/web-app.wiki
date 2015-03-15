@@ -18,11 +18,11 @@ _the pipeline that will deploy to dev and prod environments_
 _synchronized with guthub develop and master repo, will look for changes then deploy_
 * Develop 
     - deploys develop branch to [robobetty-dev.herokuapp.com](robobetty-dev.herokuapp.com)
-    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty-dev).  Then, add unique heroku api id from heroku.
-
+    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty-dev).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
 
 * Master
-    - 
+    - deploys master branch to [robobetty.herokuapp.com](robobetty.herokuapp.com) [ireceptionist.herokuapp.com](ireceptionist.herokuapp.com)
+    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty and ireceptionist).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
 
 **Environment Variables**
 * 

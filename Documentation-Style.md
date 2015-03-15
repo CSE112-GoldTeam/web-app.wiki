@@ -1,5 +1,7 @@
 The style used to document our app.
-
+##API Documentation
+See [apidocjs](http://apidocjs.com/).
+To deploy docs on gh-pages use `gulp doc-deploy`
 ##Method Documentation
 
 ```

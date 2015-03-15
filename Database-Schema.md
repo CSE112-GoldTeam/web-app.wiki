@@ -4,10 +4,10 @@ Note that every document has a unique field called `_id` used to identify it.
 ## businesses
 * **companyName:** `String`
 * **disclosure:** `String`
-* **fname:** 'String'
-* **lname:** 'String'
-* **email:** 'String'
-* **telephone:** 'String'
+* **fname:** `String`
+* **lname:** `String`
+* **email:** `String`
+* **telephone:** `String`
 * **logo:** `String` *(optional)* path to image file
 * **style:** `Style Object`
 
@@ -46,7 +46,7 @@ Note: The `_id` acts as the auth token
 * **email:** `String`
 * **state:** `String` see [states](#states) for possible values
 * **confirmationCode:** `String`
-* **admin::** 'Boolean'
+* **admin::** `Boolean`
 
 #### states
 1. **scheduled:** The person has an appointment in the future but has not yet shown up in the office.

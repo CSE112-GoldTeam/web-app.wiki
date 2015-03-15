@@ -126,6 +126,13 @@ _script for automating tasks such as builds and testing_
     - detail wiki - https://www.npmjs.com/package/gulp-minify-css
     - gulp command - ``Not needed, combined as “gulp build” with other plugin``
 
+* gulp-jshint - tool that helps detect bugs in JavaScript code and helps in error handling
+    - detail wiki - https://www.npmjs.com/package/gulp-jshint
+    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
+
+* gulp-load-plugins - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
+    - detail wiki - https://www.npmjs.com/package/gulp-load-plugins
+    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
 
 * All together (What you actually need to do):
     - ``gulp build`` - create a build folder where holds all the minified version of each file

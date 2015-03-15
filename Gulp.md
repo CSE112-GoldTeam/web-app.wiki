@@ -31,51 +31,6 @@ _script for automating tasks such as builds and testing_
     - you must have mongodb currently running (``gulp`` does meet prereq. since db is auto started)
 
 
-
-----------------------------------------------------------------------------
-
-* gulp-util - adds functionality for logging and coloring console output. etc.
-    - detail wiki - http://browsenpm.org/package/gulp-util
-    - gulp command - ``Not needed``
-
-
-* gulp-clean - clean up the folder that you want to remove for testing purpose
-    - detail wiki - http://browsenpm.org/package/gulp-clean
-    - gulp command - ``gulp clean``
-
-
-* gulp-concat - tool that helps to combine multiple javascript files into one file (useful when no function conflicts)
-    - detail wiki - https://github.com/wearefractal/gulp-concat
-    - gulp command - ``Not needed, combined as “gulp build-concat” with other plugin``
-
-
-* gulp-uglify - tool to make the file without any line break in order to minimize the file size (improve network transfer).
-    - detail wiki - https://github.com/terinjokes/gulp-uglify
-    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
-
-
-* gulp-rename - tool to rename a minified version of file in order to keep both source and result files
-    - detail wiki - https://github.com/hparra/gulp-rename
-    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
-
-
-* gulp-minify-css - tool to minify css files in order to minimize the file size (improve network transfer).
-    - detail wiki - https://www.npmjs.com/package/gulp-minify-css
-    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
-
-* gulp-jshint - tool that helps detect bugs in JavaScript code and helps in error handling
-    - detail wiki - https://www.npmjs.com/package/gulp-jshint
-    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
-
-* check-pages - plugin that has options to check web application for working links and resources
-    - detail wiki - https://www.npmjs.com/package/check-pages
-    - gulp command - ``Not needed, runs as dependency for other plugin``
-
-
-* gulp-load-plugins - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
-    - detail wiki - https://www.npmjs.com/package/gulp-load-plugins
-    - gulp command - ``Not needed, combined as “gulp build” with other plugin``
-
 * All together (What you actually need to do):
     - ``gulp build`` - create a build folder where holds all the minified version of each file
         - all javascript files from the ``./public/javascripts`` directory will be minified into ``./build``
@@ -115,3 +70,32 @@ _script for automating tasks such as builds and testing_
 
 ``gulp checkProd``
 * this helper task checks production for similar standards as checkLocal
+
+----------------------------------------------------------------------------
+
+* gulp-util - adds functionality for logging and coloring console output. etc.
+    - detail wiki - http://browsenpm.org/package/gulp-util
+
+* gulp-clean - clean up the folder that you want to remove for testing purpose
+    - detail wiki - http://browsenpm.org/package/gulp-clean
+
+* gulp-concat - tool that helps to combine multiple javascript files into one file (useful when no function conflicts)
+    - detail wiki - https://github.com/wearefractal/gulp-concat
+
+* gulp-uglify - tool to make the file without any line break in order to minimize the file size (improve network transfer).
+    - detail wiki - https://github.com/terinjokes/gulp-uglify
+
+* gulp-rename - tool to rename a minified version of file in order to keep both source and result files
+    - detail wiki - https://github.com/hparra/gulp-rename
+
+* gulp-minify-css - tool to minify css files in order to minimize the file size (improve network transfer).
+    - detail wiki - https://www.npmjs.com/package/gulp-minify-css
+
+* gulp-jshint - tool that helps detect bugs in JavaScript code and helps in error handling
+    - detail wiki - https://www.npmjs.com/package/gulp-jshint
+
+* check-pages - plugin that has options to check web application for working links and resources
+    - detail wiki - https://www.npmjs.com/package/check-pages
+
+* gulp-load-plugins - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
+    - detail wiki - https://www.npmjs.com/package/gulp-load-plugins

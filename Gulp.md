@@ -7,6 +7,7 @@ _script for automating tasks such as builds and testing_
 ``gulp``
 * this command starts the application and mongodb for localhost
 * this command handles auto refreshing of the webpage if a developer makes a changes to a file
+* dependencies [``browser-sync``]
 
 ``gulp test``
 * this command runs the karma test for the current application

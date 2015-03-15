@@ -3,13 +3,8 @@ Note that every document has a unique field called `_id` used to identify it.
 
 ## businesses
 * **companyName:** `String`
-* **username:** `String`
-* **password:** `String`
-* **email:** `String`
-* **phone:** `String`
 * **disclosure:** `String`
 * **logo:** `String` *(optional)* path to image file
-* **walkins:** `Boolean`
 * **style:** `Style Object`
 
 ### Style Object
@@ -32,6 +27,7 @@ Note: The `_id` acts as the auth token
 * **lname:** `String` *(optional)*
 * **password:** `String`
 * **phone:** `String` Format is 1234567890, does not include dashes.
+* **isAdmin:** `Boolean`
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.

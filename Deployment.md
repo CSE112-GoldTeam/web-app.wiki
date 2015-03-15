@@ -164,3 +164,12 @@ _script for automating tasks such as builds and testing_
 * this helper method is basically ``mongo --eval 'db.shutdownServer()' admin``
 * NOTE: there are important prerequisites to this command working
     - you must have db folder
+
+``gulp checkLocal``
+* this helper task watches for JavaScript and HTML files changes and checks basic functions and standards
+
+``gulp checkDev``
+* this helper task checks development for similar standards as checkLocal
+
+``gulp checkProd``
+* this helper task checks production for similar standards as checkLocal

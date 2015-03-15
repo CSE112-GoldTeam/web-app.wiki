@@ -29,7 +29,7 @@ _synchronized with guthub develop and master repo, will look for changes then de
 **Environment Variables**
 * N/A for deployment
 
-## Pipeline for Deployment
+### Pipeline for Deployment
 _the pipeline that will deploy to sandbox for deployment team to test_
 
 **Setup Commands**

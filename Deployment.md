@@ -2,15 +2,27 @@
 [ ![Codeship Status for CSE112-GoldTeam/web-app](https://codeship.com/projects/9df65660-88a3-0132-d13f-02ce2f7c7d8a/status?branch=master)](https://codeship.com/projects/59497)
 
 _used for continues integration and deployment of the app to heroku_
+* setup so when a developer pushes to a branch, will run gulp automation scripts and deploy to heroku
 
 ### Pipeline for Main Application
 _the pipeline that will deploy to dev and prod environments_
 
+**Setup Commands**
+* ``nvm install 0.10.25`` ``nvm use 0.10.25 `` - used to setup nodejs environment, tells heroku to use this specific version of nodejs
+* ``npm install`` - used to install all required plugins from the package.json
+
 **Testing**
-* 
+* ``gulp test`` - used to run karma jasmine test from the 'test' folder
 
 **Deployment**
-* 
+_synchronized with guthub develop and master repo, will look for changes then deploy_
+* Develop 
+    - deploys develop branch to [robobetty-dev.herokuapp.com](robobetty-dev.herokuapp.com)
+    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty-dev).  Then, add unique heroku api id from heroku.
+
+
+* Master
+    - 
 
 **Environment Variables**
 * 

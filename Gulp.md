@@ -32,6 +32,7 @@ _script for automating tasks such as builds and testing_
     - you must have mongodb currently running (``gulp`` does meet prereq. since db is auto started)
 
 
+``gulp build`` and ``gulp build-concat``
 * All together (What you actually need to do):
     - ``gulp build`` - create a build folder where holds all the minified version of each file
         - all javascript files from the ``./public/javascripts`` directory will be minified into ``./build``

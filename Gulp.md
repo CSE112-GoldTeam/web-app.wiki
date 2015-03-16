@@ -75,28 +75,28 @@ _script for automating tasks such as builds and testing_
 ----------------------------------------------------------------------------
 
 ``gulp-util`` - adds functionality for logging and coloring console output. etc.
-    * detail wiki - http://browsenpm.org/package/gulp-util
+* detail wiki - http://browsenpm.org/package/gulp-util
 
 ``gulp-clean`` - clean up the folder that you want to remove for testing purpose
-    * detail wiki - http://browsenpm.org/package/gulp-clean
+* detail wiki - http://browsenpm.org/package/gulp-clean
 
 ``gulp-concat`` - tool that helps to combine multiple javascript files into one file (useful when no function conflicts)
-    * detail wiki - https://github.com/wearefractal/gulp-concat
+* detail wiki - https://github.com/wearefractal/gulp-concat
 
 ``gulp-uglify`` - tool to make the file without any line break in order to minimize the file size (improve network transfer).
-    * detail wiki - https://github.com/terinjokes/gulp-uglify
+* detail wiki - https://github.com/terinjokes/gulp-uglify
 
 ``gulp-rename`` - tool to rename a minified version of file in order to keep both source and result files
-    * detail wiki - https://github.com/hparra/gulp-rename
+* detail wiki - https://github.com/hparra/gulp-rename
 
 ``gulp-minify-css`` - tool to minify css files in order to minimize the file size (improve network transfer).
-    * detail wiki - https://www.npmjs.com/package/gulp-minify-css
+* detail wiki - https://www.npmjs.com/package/gulp-minify-css
 
-* gulp-jshint - tool that helps detect bugs in JavaScript code and helps in error handling
-    - detail wiki - https://www.npmjs.com/package/gulp-jshint
+``gulp-jshint`` - tool that helps detect bugs in JavaScript code and helps in error handling
+* detail wiki - https://www.npmjs.com/package/gulp-jshint
 
-* check-pages - plugin that has options to check web application for working links and resources
-    - detail wiki - https://www.npmjs.com/package/check-pages
+``check-pages`` - plugin that has options to check web application for working links and resources
+* detail wiki - https://www.npmjs.com/package/check-pages
 
-* gulp-load-plugins - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
-    - detail wiki - https://www.npmjs.com/package/gulp-load-plugins
+``gulp-load-plugins`` - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
+* detail wiki - https://www.npmjs.com/package/gulp-load-plugins

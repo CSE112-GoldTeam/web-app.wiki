@@ -15,10 +15,11 @@ exports.example = function(req, res) {
 ```
 
 The style used to document our app.
-##API Documentation
+## How to document the API
 See [apidocjs](http://apidocjs.com/).
 To deploy docs on gh-pages use `gulp doc-deploy`
-##Method Documentation
+
+## How to document regular functions
 
 ```
 /**

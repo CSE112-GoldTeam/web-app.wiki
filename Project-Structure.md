@@ -3,12 +3,12 @@
 ├── app.js                - The main application
 |
 ├── CONTRIBUTING.md       - Very Important! - Instruction for proper GitHub usage
-├── karma.config.js       - Config settings for karama
+├── README.md             - README
+├── apidoc.js             - The config settings for apidocjs inline doc generator
+├── apidoc_header.js      - The header file apidocjs looks at to generate header
 ├── gulpfile.js           - Automation scripts for build, deploy, testing, 
 |                           auto-documentation generation
-├── README.md             - README
-├── apidoc_header.js      - The header file apidocjs looks at to generate header
-├── apidoc.js             - The config settings for apidocjs inline doc generator
+├── karma.config.js       - Config settings for karama
 ├── newrelic.js           - New Relic settings for app health monitoring
 ├── package.json          - App dependencies 
 |

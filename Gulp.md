@@ -74,7 +74,7 @@ _script for automating tasks such as builds and testing_
 
 ----------------------------------------------------------------------------
 
-* gulp-util - adds functionality for logging and coloring console output. etc.
+``gulp-util`` - adds functionality for logging and coloring console output. etc.
     - detail wiki - http://browsenpm.org/package/gulp-util
 
 * gulp-clean - clean up the folder that you want to remove for testing purpose
@@ -84,7 +84,7 @@ _script for automating tasks such as builds and testing_
     - detail wiki - https://github.com/wearefractal/gulp-concat
 
 * gulp-uglify - tool to make the file without any line break in order to minimize the file size (improve network transfer).
-    - detail wiki - https://github.com/terinjokes/gulp-uglify
+    * detail wiki - https://github.com/terinjokes/gulp-uglify
 
 * gulp-rename - tool to rename a minified version of file in order to keep both source and result files
     - detail wiki - https://github.com/hparra/gulp-rename

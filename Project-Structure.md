@@ -4,7 +4,8 @@
 |
 ├── CONTRIBUTING.md       - Very Important! - Instruction for proper GitHub usage
 ├── karma.config.js       - Config settings for karama
-├── gulpfile.js           - Automation scripts for build, deploy, testing, auto-documentation generation
+├── gulpfile.js           - Automation scripts for build, deploy, testing, 
+|                           auto-documentation generation
 ├── README.md             - README
 ├── apidoc_header.js      - The header file apidocjs looks at to generate header
 ├── apidoc.js             - The config settings for apidocjs inline doc generator

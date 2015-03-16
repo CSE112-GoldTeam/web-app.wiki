@@ -11,8 +11,8 @@
 ├── newrelic.js           - New Relic settings for app health monitoring
 ├── package.json          - App dependencies 
 |
-├── public/               - Public static files
-├── config/               - Configuration Files
+├── public/               - Public static files 
+├── config/               - Configuration files 
 ├── test/                 - Karma Tests 
 ├── auth/                 - Authentication library
 ├── view/                 - Hogan views

@@ -1,1 +1,0 @@
-![Org Chart](http://i.imgur.com/ZUlusyd.png)

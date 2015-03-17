@@ -9,13 +9,13 @@ See the newest api docs [here](http://cse112-goldteam.github.io/web-app/)!
 
 ***
 
-## How to document the API
+## Documenting API
 See [apidocjs](http://apidocjs.com/).
 To deploy docs on gh-pages use `gulp doc-deploy`
 
 ***
 
-## How to document regular functions
+## Documenting Methods
 
 ```
 /**

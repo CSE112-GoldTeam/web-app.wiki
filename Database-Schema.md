@@ -31,7 +31,7 @@ Note: The `_id` acts as the auth token
 * **lname:** `String` *(optional)*
 * **password:** `String`
 * **phone:** `String` Format is 1234567890, does not include dashes.
-* **Admin:** `Boolean`
+* **admin:** `Boolean`
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.

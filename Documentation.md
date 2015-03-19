@@ -1,4 +1,8 @@
 ## Zero Day Plan for Technical Writers
+Familiarize yourself with the follow technologies:
+
+* gulp for build automation
+* [ApiDocJS](http://apidocjs.com/)
 
 ***
 

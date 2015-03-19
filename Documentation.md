@@ -9,8 +9,7 @@ See the newest api docs [here](http://cse112-goldteam.github.io/web-app/)!
 
 ***
 
-## Auto-generating API Documents 
-## and Deployment to gh-pages
+## Auto-generating API Documents and Deployment to gh-pages
 See [apidocjs](http://apidocjs.com/).
 To deploy docs on gh-pages use `gulp doc-deploy`
 

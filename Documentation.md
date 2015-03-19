@@ -42,7 +42,7 @@ After a while the architect team finalized the system design of the API which wa
 
 We decided to use two gulp's library to auto-generate the documentation [`gulp-apidoc`](https://www.npmjs.com/package/apidoc) and then deploy it [`gulp-gh-pages`](https://www.npmjs.com/package/gh-pages). As a plus, we made gulp open up a browser of the page the documentation is deployed to with a library called [`gulp-open`](https://www.npmjs.com/package/gulp-open).
 
-### Auto-Generating API Documents 
+### Auto-Generating Docs 
 Documentation like the following will be scanned by apidocjs and auto-generate a nice web page containing the documentation:
 ```
 /**
@@ -64,7 +64,7 @@ gulp apidoc
 ```
 Then you'll see a folder in the root directory `/apidocs` and inside is the `index.html` file that will show the REST API documentation. 
 
-### Deploying the Documentation to gh-pages
+### Deploying the Docs to gh-pages
 If you're confident that your api is ready to show the world (developers) simply run the follow command :
 ```
 gulp doc-deploy

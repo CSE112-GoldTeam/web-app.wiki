@@ -18,52 +18,24 @@ Familiarize yourself with the follow technologies:
 ## REST API Documentation 
 **See the newest api docs [LIVE HERE](http://cse112-goldteam.github.io/web-app/)!**
 
-###Auto-generating API Documents and Deployment to gh-pages
-See [apidocjs](http://apidocjs.com/).
-To deploy docs on gh-pages use `gulp doc-deploy`
+We decided to use two gulp's library to auto-generate the documentation [`gulp-apidoc`](https://www.npmjs.com/package/apidoc) and then deploy it [`gulp-gh-pages`](https://www.npmjs.com/package/gh-pages). As a plus, we made gulp open up a browser of the page the documentation is deployed to with a library called [`gulp-open`](https://www.npmjs.com/package/gulp-open).
 
+### Auto-Generating API Documents 
+
+To learn more about the syntax used to do inline documentation. See [apidocjs](http://apidocjs.com/).
+
+Assuming you cloned the webapp project and have the app setup, to generate the documentation locally (this is useful to see small changes as you update the documentation without deploying it every time) from the inline documentation that you've done, you can run in the terminal:
 ```
-// Generate API Doc
-var gulp = require('gulp'),
-    apidoc = require('gulp-apidoc');
-
-gulp.task('apidoc', function(){
-          plugins.apidoc.exec({
-            src: "routes/api",
-            dest: "apidoc/"
-          });
-});
-
-// Deploy API Docs to gh pages
-var deploy = require('gulp-gh-pages');
-
-gulp.task('deploy-gh', function () {
-   	var currentdate = new Date();    
-	var timeString = currentdate.getDate() + "/"
-                + (currentdate.getMonth()+1)  + "/"
-                + currentdate.getFullYear() + " @ "
-                + currentdate.getHours() + ":"
-                + currentdate.getMinutes() + ":"
-                + currentdate.getSeconds();
-    var options = {
-        message :  "Update API Doc --skip-ci"
-    };
-    return gulp.src('./apidoc/**/*')
-        .pipe(plugins.deploy(options));
-});
-
-var open = require('gulp-open');
-
-// Open API Docs
-gulp.task('apidoc-url', function(){
-  var options = {
-    url: 'http://cse112-goldteam.github.io/web-app/'
-  };
-  return gulp.src('./README.md')
-  .pipe(plugins.open('', options));
-});
-gulp.task('doc-deploy', ['apidoc','deploy-gh','apidoc-url']);
+gulp apidoc
 ```
+Then you'll see a folder in the root directory `/apidocs` and inside is the `index.html` file that will show the REST API documentation. 
+
+### Deploying the Documentation to gh-pages
+If you're confident that your api is ready to show the world (developers) simply run the follow command :
+```
+gulp doc-deploy
+```
+which generates the doc and deploy it simultaneously
 
 ***
 

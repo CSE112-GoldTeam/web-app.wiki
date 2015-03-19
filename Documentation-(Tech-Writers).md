@@ -8,7 +8,7 @@
 * [Internal (Non-Mobile) API Documentation](#internal-non-mobile-api-documentation)
 * [Future Goals](#future-goals)
 
-## Zero-DayPlan for Technical Writers
+## Zero-Day Plan for Technical Writers
 Familiarize yourself with the follow technologies:
 * REST API design and documentation
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code

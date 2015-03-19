@@ -1,4 +1,4 @@
-## Zero Day Boot Up Plan for Technical Writers
+## Zero-Day Boot-Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:
 * REST API design and documentation
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code

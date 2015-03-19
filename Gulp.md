@@ -101,3 +101,15 @@ _script for automating tasks such as builds and testing_
 
 ``gulp-load-plugins`` - tool that helps minify the lines of dependencies and loads the dependencies from the package.json
 * detail wiki - https://www.npmjs.com/package/gulp-load-plugins
+
+
+----------------------------------------------------------------------------
+
+
+### Documentation Commands
+
+``gulp apidoc``
+* Generates a folder in the root with the documentation in the code. To learn more about syntax [apidocjs](http://apidocjs.com/)
+
+``gulp doc-deploy``
+* Similar to `gulp apidoc` but also deploys to gh-pages.

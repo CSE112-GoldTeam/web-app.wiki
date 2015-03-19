@@ -3,8 +3,8 @@
 * [Contributing](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
 * [REST API](#rest-api-documentation)
-   * [Auto-Generating Mobile API Documentation](#auto-generating-api-documents)
-   * [Deploy Documentation](#deploying-the-documentation-to-gh-pages)
+   * [Auto-Generating Docs](#auto-generating-docs)
+   * [Deploying Docs to gh-pages](#deploying-the-docs-to-gh-pages)
 * [Internal (Non-Mobile) API Documentation](#internal-non-mobile-api-documentation)
 * [Future Goals](#future-goals)
 

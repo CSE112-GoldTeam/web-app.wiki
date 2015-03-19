@@ -77,7 +77,7 @@ which generates the doc and deploy it simultaneously
 ***
 
 ## Internal (Non-Mobile) API Documentation
-
+These are comments not relating to the REST API, which are used internally for the web app. In the future it would also be great to automatically generate documentation for these comments as well using [jsdoc](http://usejsdoc.org/). We followed their guidelines so it should be easy to integrate into gulp.
 ```
 /**
  * Takes an HTTP Basic Auth String and returns the username and password parts of it.

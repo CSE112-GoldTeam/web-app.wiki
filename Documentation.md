@@ -1,3 +1,6 @@
+# Table of Contents
+* [[my internal link|zero-day]]
+
 ## Zero-Day Boot-Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:
 * REST API design and documentation

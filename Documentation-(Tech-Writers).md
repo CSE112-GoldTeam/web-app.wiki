@@ -32,7 +32,7 @@ After a while the architect team finalized the system design of the API which wa
 
 So we decided to make our [own](http://alexhgian.github.io/cse112-dynamic-rest-documenter/), but soon realized there's a better option out there [apidocjs](http://apidocjs.com/) which has many features like converting comments in the source code into a web page for documenting a REST API. 
 
-The results is this github page, http://cse112-goldteam.github.io/web-app/
+You can see the results of the api documentation here: http://cse112-goldteam.github.io/web-app/
 ***
 
 ##  Contributing - IMPORTANT!

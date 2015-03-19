@@ -1,4 +1,12 @@
-## The Journey from documentation tool to tool.
+## An Introduction - The Documentation Journey from Tool to Tool.
+First off, we always delegate task via our Trello task board. Each individual is assigned a part of the code to document base. 
+
+We actually worked very closely with the Architect team, so closely that the teams were both merged and we often internchanged task. Sometimes architects would help document the app, while some tech writers would join in the design meetings to contribute their ideas.
+
+Our first tool was **Google Docs**, while the Architect team was planning out the API they also wrote some general API documentation. At this point, we had no idea how to design a REST API let alone document it, so the documentation very in depth. It only included some url paths like `/api/business/`
+
+After a while the architect team finalized the system design of the API which was still ever changing, we decided to move the documentation to the **Github Wiki**. There were many cons in using the Github Wiki, 
+
 ## Zero Day Boot Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:
 
@@ -7,7 +15,7 @@ Familiarize yourself with the follow technologies:
 
 ***
 
-## REST API Documentation
+## REST API Documentation Live Here
 See the newest api docs [here](http://cse112-goldteam.github.io/web-app/)!
 
 ###Auto-generating API Documents and Deployment to gh-pages

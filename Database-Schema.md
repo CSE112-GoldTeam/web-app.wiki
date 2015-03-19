@@ -7,7 +7,7 @@ Note that every document has a unique field called `_id` used to identify it.
 * **fname:** `String`
 * **lname:** `String`
 * **email:** `String`
-* **telephone:** `String`
+* **phone:** `String`
 * **logo:** `String` *(optional)* path to image file
 * **style:** `Style Object`
 

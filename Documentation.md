@@ -1,5 +1,12 @@
 # Table of Contents
 * [Zero-Day Boot-Up Plan for Technical Writers](#zero-day-boot-up-plan-for-technical-writers)
+* [Contributing](#contributing---important)
+* [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
+* [REST API](#rest-api-documentation)
+   * [Auto-Generating Mobile API Documentation](#auto-generating-api-documents)
+   * [Deploy Documentation](#deploying-the-documentation-to-gh-pages)
+* [Internal (Non-Mobile) API Documentation](#internal-non-mobile-api-documentation)
+* [Future Goals](#future-goals)
 
 ## Zero-Day Boot-Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:

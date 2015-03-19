@@ -3,7 +3,7 @@ Familiarize yourself with the follow technologies:
 * REST API design and documentation
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code
 * [gulp](http://gulpjs.com/) for build automation to run documentation libraries and deploy generated docs
-* [JSDOC](http://usejsdoc.org/) - this has not been implemented yet, but our documentation style for the Non-Mobile REST API follows their standards.
+* [JSDOC](http://usejsdoc.org/) - this has **not been implemented** yet, but our documentation style for the Non-Mobile REST API follows their standards.
 
 ***
 

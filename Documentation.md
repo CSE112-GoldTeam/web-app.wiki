@@ -12,7 +12,7 @@ For the Technical Lead,
 ***
 
 ##  Contributing - IMPORTANT!
-when contributing anything, including documentation, follow the [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model this is vital for maintain a clean and healthy repo with out crazy merge issues and allows the maintainer of the repository locate issues easily.
+When contributing anything, including documentation, follow the [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model this is vital for maintain a clean and healthy repo with out crazy merge issues and allows the maintainer of the repository locate issues easily.
 
 ***
 

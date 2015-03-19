@@ -1,5 +1,5 @@
 # Table of Contents
-* [[my internal link|#zero-day-boot-up-plan-for-technical-writers]]
+* [Zero-Day Boot-Up Plan for Technical Writers](#Zero-Day-Boot-Up-Plan-for-Technical-Writers)
 
 ## Zero-Day Boot-Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:

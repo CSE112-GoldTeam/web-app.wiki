@@ -92,3 +92,7 @@ function decodeAuthString(authString) {
     };
 }
 ```
+
+###Future Goals
+
+Documentation generation for other code besides the REST API using [jsdoc](http://usejsdoc.org/).

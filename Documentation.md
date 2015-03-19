@@ -2,7 +2,7 @@
 * [Zero-Day Boot-Up Plan for Technical Writers](#zero-day-boot-up-plan-for-technical-writers)
 * [Contributing](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
-* [REST API](#rest-api-documentation)
+* [REST API Documentation](#rest-api-documentation)
    * [Auto-Generating Docs](#auto-generating-docs)
    * [Deploying Docs to gh-pages](#deploying-the-docs-to-gh-pages)
 * [Internal (Non-Mobile) API Documentation](#internal-non-mobile-api-documentation)

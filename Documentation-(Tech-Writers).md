@@ -1,6 +1,6 @@
 # Table of Contents
 * [Zero-Day Plan for Technical Writers](#zero-day-plan-for-technical-writers)
-* [Contributing](#contributing---important)
+* [Contributing - IMPORTANT!](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
 * [REST API Documentation](#rest-api-documentation)
    * [Auto-Generating Docs](#auto-generating-docs)

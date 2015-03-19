@@ -1,5 +1,5 @@
 # Table of Contents
-* [Zero-Day Plan for Technical Writers](#zero-day-boot-up-plan-for-technical-writers)
+* [Zero-Day Plan for Technical Writers](#zero-day-plan-for-technical-writers)
 * [Contributing](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
 * [REST API Documentation](#rest-api-documentation)
@@ -8,7 +8,7 @@
 * [Internal (Non-Mobile) API Documentation](#internal-non-mobile-api-documentation)
 * [Future Goals](#future-goals)
 
-## Zero-Day Boot-Up Plan for Technical Writers
+## Zero-DayPlan for Technical Writers
 Familiarize yourself with the follow technologies:
 * REST API design and documentation
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code

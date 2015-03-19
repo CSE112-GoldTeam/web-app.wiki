@@ -23,7 +23,19 @@ After a while the architect team finalized the system design of the API which wa
 We decided to use two gulp's library to auto-generate the documentation [`gulp-apidoc`](https://www.npmjs.com/package/apidoc) and then deploy it [`gulp-gh-pages`](https://www.npmjs.com/package/gh-pages). As a plus, we made gulp open up a browser of the page the documentation is deployed to with a library called [`gulp-open`](https://www.npmjs.com/package/gulp-open).
 
 ### Auto-Generating API Documents 
-
+Documentation like the following will be scanned by apidocjs and auto-generate a nice web page containing the documentation:
+```
+/**
+ * @api {get} /user/:id Request User information
+ * @apiName GetUser
+ * @apiGroup User
+ *
+ * @apiParam {Number} id Users unique ID.
+ *
+ * @apiSuccess {String} firstname Firstname of the User.
+ * @apiSuccess {String} lastname  Lastname of the User.
+ */
+```
 To learn more about the syntax used to do inline documentation. See [apidocjs](http://apidocjs.com/).
 
 Assuming you cloned the webapp project and have the app setup, to generate the documentation locally (this is useful to see small changes as you update the documentation without deploying it every time) from the inline documentation that you've done, you can run in the terminal:
@@ -52,23 +64,7 @@ which generates the doc and deploy it simultaneously
  * indicating that the auth string is not valid.
  */
 function decodeAuthString(authString) {
-    var buffer = new Buffer(authString, 'base64');
-    var s = buffer.toString();
-
-    //Split into 2 parts at the first instance of the : . We know that the first
-    //: will be the separator since emails cannot contain ports
-    var parts = s.split(':');
-    //If it doesn't have two parts it's an error
-    if (parts.length < 2) {
-        return false;
-    }
-    var email = parts[0];
-    var password = parts.slice(1).join(':');
-
-    return {
-        email: email,
-        password: password
-    };
+    ...
 }
 ```
 

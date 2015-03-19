@@ -1,5 +1,5 @@
 # Table of Contents
-* [Zero-Day Boot-Up Plan for Technical Writers](#zero-day-boot-up-plan-for-technical-writers)
+* [Zero-Day Plan for Technical Writers](#zero-day-boot-up-plan-for-technical-writers)
 * [Contributing](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
 * [REST API Documentation](#rest-api-documentation)

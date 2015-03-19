@@ -30,6 +30,7 @@ Our first tool was **Google Docs**, while the Architect team was planning out th
 
 After a while the architect team finalized the system design of the API which was still ever changing, we decided to move the documentation to the **Github Wiki**. There were many cons in using the Github Wiki, if you know anything about github's markdown, there are no custom colors for fonts. This made it horrible to read and distinguish an API method like `GET` `POST` `UPDATE` `DELETE` `PATCH`
 
+So we decided to make our [own](http://alexhgian.github.io/cse112-dynamic-rest-documenter/), but soon realized there's a better option out there [apidocjs](apidocjs.com)
 ***
 
 ##  Contributing - IMPORTANT!

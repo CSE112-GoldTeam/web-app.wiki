@@ -1,8 +1,9 @@
-## Zero Day Plan for Technical Writers
+## Zero Day Boot Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:
 
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code
 * [gulp](http://gulpjs.com/) for build automation to run documentation libraries and deploy generated docs
+
 ***
 
 ## REST API Documentation

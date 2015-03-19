@@ -1,6 +1,6 @@
 # Business Side
 
-## office/done
+## business/addemployees
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -9,7 +9,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/dashboard
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -18,7 +18,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/formbuilder
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -27,7 +27,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/landing
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -36,7 +36,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/login
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -45,7 +45,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/register
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -54,7 +54,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/registeremployees
 ### **Test case 1**
 ### Description
 ### Expected Behavior
@@ -63,7 +63,7 @@
 ### **General Feel**
 ### **Tested Browsers**
 
-## office/done
+## business/viewform
 ### **Test case 1**
 ### Description
 ### Expected Behavior

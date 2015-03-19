@@ -1,7 +1,7 @@
 # Table of Contents
 * [Zero-Day Plan for Technical Writers](#zero-day-plan-for-technical-writers)
-* [Contributing - IMPORTANT!](#contributing---important)
 * [Introduction](#an-introduction---the-documentation-journey-from-tool-to-tool)
+* [Contributing - IMPORTANT!](#contributing---important)
 * [REST API Documentation](#rest-api-documentation)
    * [Auto-Generating Docs](#auto-generating-docs)
    * [Deploying Docs to gh-pages](#deploying-the-docs-to-gh-pages)
@@ -21,12 +21,7 @@ For the Technical Lead,
  
 ***
 
-##  Contributing - IMPORTANT!
-When contributing anything, including documentation, follow the [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model this is vital for maintain a clean and healthy repo with out crazy merge issues and allows the maintainer of the repository to locate issues easily.
-
-***
-
-## An Introduction - The Documentation Journey from Tool to Tool.
+## Our Journey from tool to tool
 First off, we always delegate task via our Trello task board. Each individual is assigned a part of the code to document base. 
 
 We actually worked very closely with the Architect team, so closely that the teams were both merged and we often internchanged task. Sometimes architects would help document the app, while some tech writers would join in the design meetings to contribute their ideas.
@@ -34,6 +29,11 @@ We actually worked very closely with the Architect team, so closely that the tea
 Our first tool was **Google Docs**, while the Architect team was planning out the API they also wrote some general API documentation. At this point, we had no idea how to design a REST API let alone document it, so the documentation very in depth. It only included some url paths like `/api/business/`
 
 After a while the architect team finalized the system design of the API which was still ever changing, we decided to move the documentation to the **Github Wiki**. There were many cons in using the Github Wiki, if you know anything about github's markdown, theres no way in color the font. This made it horrible to read and distinguish an API method like `GET` `POST` `UPDATE` `DELETE` `PATCH`
+
+***
+
+##  Contributing - IMPORTANT!
+When contributing anything, including documentation, follow the [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model this is vital for maintain a clean and healthy repo with out crazy merge issues and allows the maintainer of the repository to locate issues easily.
 
 ***
 

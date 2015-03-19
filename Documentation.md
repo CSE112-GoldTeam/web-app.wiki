@@ -9,11 +9,7 @@ Familiarize yourself with the follow technologies:
 ## REST API Documentation
 See the newest api docs [here](http://cse112-goldteam.github.io/web-app/)!
 
-[Google Doc](https://docs.google.com/document/d/1lFR8qPs1ZAExa0HeGemaesbZ_Lq6bbxEnWeI8zMNFK4/edit?usp=sharing) Version for editing.
-
-***
-
-## Auto-generating API Documents and Deployment to gh-pages
+###Auto-generating API Documents and Deployment to gh-pages
 See [apidocjs](http://apidocjs.com/).
 To deploy docs on gh-pages use `gulp doc-deploy`
 
@@ -93,6 +89,7 @@ function decodeAuthString(authString) {
 }
 ```
 
-###Future Goals
+***
+##Future Goals
 
 Documentation generation for other code besides the REST API using [jsdoc](http://usejsdoc.org/).

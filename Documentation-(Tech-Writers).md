@@ -14,7 +14,7 @@ Familiarize yourself with the follow technologies:
 * [ApiDocJS](http://apidocjs.com/) - for automatic documentation generation from inline code
 * [gulp](http://gulpjs.com/) for build automation to run documentation libraries and deploy generated docs
 * [JSDOC](http://usejsdoc.org/) - this has **not been implemented** yet, but our documentation style for the Non-Mobile REST API follows their standards.
-* Learn about [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model for github when contributing
+* Learn about [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model for github when contributing. See the [Contributing](#contributing---important) section.
 
 For the Technical Lead, 
 * Assign Technical Writers to the github organization to the Architect and Technical Writer group. This will give them read-only access to the repo, so they must use a [_fork and pull-request_](https://help.github.com/articles/using-pull-requests/) model to contribute their documentation.

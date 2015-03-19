@@ -5,7 +5,7 @@ We actually worked very closely with the Architect team, so closely that the tea
 
 Our first tool was **Google Docs**, while the Architect team was planning out the API they also wrote some general API documentation. At this point, we had no idea how to design a REST API let alone document it, so the documentation very in depth. It only included some url paths like `/api/business/`
 
-After a while the architect team finalized the system design of the API which was still ever changing, we decided to move the documentation to the **Github Wiki**. There were many cons in using the Github Wiki, if you know anything about github's markdown, theres no way in color the font. This made it horrible to read and distinguish an API method like `GET` `POST` `UPDATE` `DELETE`
+After a while the architect team finalized the system design of the API which was still ever changing, we decided to move the documentation to the **Github Wiki**. There were many cons in using the Github Wiki, if you know anything about github's markdown, theres no way in color the font. This made it horrible to read and distinguish an API method like `GET` `POST` `UPDATE` `DELETE` `PATCH`
 
 ## Zero Day Boot Up Plan for Technical Writers
 Familiarize yourself with the follow technologies:

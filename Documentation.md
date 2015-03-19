@@ -41,7 +41,7 @@ which generates the doc and deploy it simultaneously
 
 ***
 
-## Documenting Methods
+## Internal (Non-Mobile) API Documentation
 
 ```
 /**

@@ -4,7 +4,7 @@ These use cases deal with actions only done by a business.
 ## Landing Page
 **URL:** /
 
-**Wireframe:** <http://cse112oldproj.herokuapp.com/>
+**Wireframe:** <woops.. sorry accidetly updated>
 
 **Purpose:** Give a quick introduction as to what RoboBetty is and convince people to sign up.
 
